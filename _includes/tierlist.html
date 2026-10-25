@@ -1,0 +1,44 @@
+{%- comment -%}
+  A tier list from one _data/meta file:  {% include tierlist.html data=site.data.meta.ai_models %}
+  Optional: lists=true also shows the category rankings; limit=N caps items per tier.
+  Every value is HTML-escaped: the data comes from an outside API or a curated file.
+{%- endcomment -%}
+{%- assign d = include.data -%}
+<style>
+.tl { margin: 1rem 0 1.5rem; font-size: .95rem; }
+.tl-row { display: flex; border: 1px solid rgba(128,128,128,.35); border-radius: 8px; margin-bottom: 6px; overflow: hidden; }
+.tl-label { flex: 0 0 4.5rem; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #111; font-weight: 800; padding: .4rem 0; }
+.tl-label b { font-size: 1.5rem; line-height: 1; }
+.tl-label small { font-size: .7rem; font-weight: 600; }
+.tl-items { display: flex; flex-wrap: wrap; gap: 6px; padding: 6px; }
+.tl-item { border: 1px solid rgba(128,128,128,.35); border-radius: 6px; padding: .25rem .5rem; min-width: 7rem; }
+.tl-item span { display: block; font-size: .75rem; opacity: .75; }
+.tl-SSS { background: #e879f9; } .tl-SS { background: #c084fc; } .tl-S { background: #f87171; }
+.tl-A { background: #fdba74; } .tl-B { background: #fde047; } .tl-C { background: #86efac; } .tl-D { background: #93c5fd; }
+.tl-meta { font-size: .8rem; opacity: .8; }
+.tl-lists { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; }
+</style>
+<div class="tl">
+{%- for t in d.tiers %}{% if t.items.size > 0 %}
+  <div class="tl-row">
+    <div class="tl-label tl-{{ t.tier | escape }}"><b>{{ t.tier | escape }}</b><small>{{ t.range | escape }}</small></div>
+    <div class="tl-items">
+    {%- assign shown = t.items -%}{%- if include.limit -%}{%- assign shown = t.items | slice: 0, include.limit -%}{%- endif -%}
+    {%- for i in shown %}
+      <div class="tl-item">{{ i.name | escape }}{% if i.score %} <strong>{{ i.score | escape }}</strong>{% endif %}<span>{{ i.by | escape }}{% if i.note %} · {{ i.note | escape }}{% endif %}</span></div>
+    {%- endfor %}
+    {%- if include.limit and t.items.size > include.limit %}<div class="tl-item">+{{ t.items.size | minus: include.limit }} more</div>{% endif %}
+    </div>
+  </div>
+{%- endif %}{% endfor %}
+  <p class="tl-meta">As of {{ d.as_of | escape }}. Source: {% if d.source_url %}<a href="{{ d.source_url | escape }}">{{ d.source | escape }}</a>{% else %}{{ d.source | escape }}{% endif %}{% if d.index_version != "" and d.index_version %} (v{{ d.index_version | escape }}){% endif %}. {{ d.method | escape }}{% if d.note %} {{ d.note | escape }}{% endif %}</p>
+</div>
+{%- if include.lists and d.lists.size > 0 %}
+<div class="tl-lists">
+{%- for l in d.lists %}
+  <div><h4>{{ l.title | escape }}</h4><p class="tl-meta">{{ l.measure | escape }}</p><ol>
+  {%- for i in l.items %}<li>{{ i.name | escape }} <strong>{{ i.score | escape }}</strong> <span class="tl-meta">{{ i.by | escape }}{% if i.note %} · {{ i.note | escape }}{% endif %}</span></li>{% endfor %}
+  </ol></div>
+{%- endfor %}
+</div>
+{%- endif %}

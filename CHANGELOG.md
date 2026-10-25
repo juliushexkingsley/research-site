@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-10-25 (meta)
+
+### Added
+- **Metas**: `/meta/` hub and `/meta/ai-models/`, a tier list of the strongest AI models (SSS to C, relative to the leader) with coding, agent, value and speed rankings; the top tiers on the front page.
+- `scripts/models.py` + `.github/workflows/meta.yml`: daily update from the Artificial Analysis free API (needs the `AA_API_KEY` secret); 6 tests.
+- `_includes/tierlist.html`: one escaped template for every meta.
+- Seed data from the public leaderboard (2026-10-25), asterisked scores left out.
+
 ## [0.2.0] - 2026-10-25
 
 ### Added

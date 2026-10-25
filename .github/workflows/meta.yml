@@ -1,0 +1,40 @@
+# Every day: refresh the AI model meta (tier list + category rankings) from Artificial Analysis.
+name: AI model meta
+
+on:
+  schedule:
+    - cron: "47 22 * * *"    # 22:47 UTC = 06:47 Philippines, before the daily briefing (23:07)
+  workflow_dispatch:
+
+permissions:
+  contents: write            # commit _data/meta/ai_models.json
+  pages: write               # ask GitHub Pages to rebuild
+
+concurrency:
+  group: site-data           # shared with nothing else that writes _data; one run at a time
+  cancel-in-progress: false
+
+jobs:
+  meta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - run: python -m unittest discover -s tests
+      - run: python scripts/models.py
+        env:
+          AA_API_KEY: ${{ secrets.AA_API_KEY }}   # free key from artificialanalysis.ai; unset = no change
+      - name: commit and rebuild
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add _data/meta/ai_models.json
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -m "Update the AI model meta for $(date -u +%F)"
+          git push
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" --silent

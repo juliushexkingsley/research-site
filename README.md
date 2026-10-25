@@ -9,6 +9,9 @@ Built by GitHub Pages with Jekyll and the `minima` theme: there is nothing to bu
 | `_config.yml` | site title, theme, base URL, menu |
 | `index.md`, `research.md`, `about.md` | the pages |
 | `_posts/YYYY-MM-DD-title.md` | blog posts (front matter: `layout: post`, `title`, `date`) |
+| `meta.md`, `meta/*.md` | the metas: tier lists of what's strongest now, field by field |
+| `_data/meta/*.json` | each meta's data (tiers, category lists, source, as-of date) |
+| `_includes/tierlist.html` | the tier-list template every meta page uses (HTML-escapes all data) |
 
 ## Automation
 
@@ -23,7 +26,7 @@ a Pages build by itself). `jekyll-feed` publishes every post at
 
 ```text
 python scripts/briefing.py --dry-run     # print today's briefing
-python -m unittest discover -s tests     # 5 tests, no network
+python -m unittest discover -s tests     # 11 tests, no network
 ```
 
 Security: the script fetches only `raw.githubusercontent.com/jericho3110/{ai-research,cybersecurity-research}/main/`,
@@ -32,6 +35,30 @@ caps downloads at 2 MB, and wraps the post body in `{% raw %}` so text from
 a feed can never run Liquid template code. No AI model, no secrets. The
 workflow has `contents: write` and `pages: write` only, with actions
 pinned to commit SHAs.
+
+### The AI model meta
+
+Every day at 06:47 Philippine time, [`.github/workflows/meta.yml`](.github/workflows/meta.yml)
+runs `scripts/models.py`: it reads the [Artificial Analysis](https://artificialanalysis.ai/)
+free API, keeps each model family's best variant, tiers them by distance
+from the leader (SSS within 4 points, SS 8, S 15, A 20, B 28, C 35), ranks
+coding, agents, value and speed, and writes `_data/meta/ai_models.json`.
+The front page and `/meta/ai-models/` render it with `_includes/tierlist.html`.
+
+**One-time setup (needed for the daily update):** create a free account at
+[artificialanalysis.ai](https://artificialanalysis.ai/data-api), copy the API
+key, then in this repo: Settings > Secrets and variables > Actions > New
+repository secret, name `AA_API_KEY`. Until then the page shows the data
+seeded by hand on 2026-10-25, and the workflow changes nothing.
+
+```text
+AA_API_KEY=... python scripts/models.py --dry-run   # print the new data
+python scripts/models.py --from-file saved.json      # build from a saved response, no key
+```
+
+Security: fetches one fixed URL with a size and page cap; the key lives only
+in the Actions secret and the environment; numbers out of range and control
+characters are dropped; the template escapes every value.
 
 How to read, share or extend the updates: [docs/STAYING_CURRENT.md](docs/STAYING_CURRENT.md).
 

@@ -14,3 +14,11 @@ sources and code. Claims are labelled by the kind of source behind them
 marked, so you can check them yourself.
 
 **Start with:** [the research index]({{ "/research/" | relative_url }}).
+
+## The AI model meta right now
+
+The strongest AI models today, updated daily ([full list, plus coding,
+agents, value and speed]({{ "/meta/ai-models/" | relative_url }}); all
+fields: [the metas]({{ "/meta/" | relative_url }})).
+
+{% include tierlist.html data=site.data.meta.ai_models limit=6 %}
