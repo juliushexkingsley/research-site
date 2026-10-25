@@ -1,0 +1,38 @@
+# Every day: build the daily briefing post from our own repos' digest and KEV watch, then rebuild the site.
+name: daily briefing
+
+on:
+  schedule:
+    - cron: "7 23 * * *"     # 23:07 UTC = 07:07 Philippines, after the digest (06:17) and KEV watch (06:37)
+  workflow_dispatch:
+
+permissions:
+  contents: write            # commit the post
+  pages: write               # ask GitHub Pages to rebuild (a push by this token doesn't trigger one)
+
+concurrency:
+  group: briefing
+  cancel-in-progress: false
+
+jobs:
+  briefing:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - run: python -m unittest discover -s tests
+      - run: python scripts/briefing.py
+      - name: commit and rebuild
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add _posts
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -m "Add daily briefing for $(date -u +%F)"
+          git push
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" --silent

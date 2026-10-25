@@ -10,10 +10,15 @@ github_username: jericho3110
 permalink: /:year/:month/:day/:title/
 minima:
   skin: auto            # light or dark, following the reader's system setting
+plugins:
+  - jekyll-feed     # /feed.xml: an RSS feed of every post (supported by GitHub Pages)
 header_pages:
   - research.md
+  - how-it-works.md
   - about.md
 exclude:
+  - scripts/
+  - tests/
   - README.md
   - CHANGELOG.md
   - LICENSE

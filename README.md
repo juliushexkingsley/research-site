@@ -10,6 +10,29 @@ Built by GitHub Pages with Jekyll and the `minima` theme: there is nothing to bu
 | `index.md`, `research.md`, `about.md` | the pages |
 | `_posts/YYYY-MM-DD-title.md` | blog posts (front matter: `layout: post`, `title`, `date`) |
 
+## Automation
+
+Every day at 07:07 Philippine time, [`.github/workflows/briefing.yml`](.github/workflows/briefing.yml)
+runs `scripts/briefing.py`: it reads the day's digest from
+[ai-research](https://github.com/jericho3110/ai-research) and the KEV watch from
+[cybersecurity-research](https://github.com/jericho3110/cybersecurity-research),
+writes `_posts/YYYY-MM-DD-daily-briefing.md`, commits it, and asks GitHub
+Pages to rebuild (a push made by the workflow's own token doesn't trigger
+a Pages build by itself). `jekyll-feed` publishes every post at
+`/feed.xml`.
+
+```text
+python scripts/briefing.py --dry-run     # print today's briefing
+python -m unittest discover -s tests     # 5 tests, no network
+```
+
+Security: the script fetches only `raw.githubusercontent.com/jericho3110/{ai-research,cybersecurity-research}/main/`,
+keeps only lines matching the exact shapes those repos' generators write,
+caps downloads at 2 MB, and wraps the post body in `{% raw %}` so text from
+a feed can never run Liquid template code. No AI model, no secrets. The
+workflow has `contents: write` and `pages: write` only, with actions
+pinned to commit SHAs.
+
 ## Writing a post
 
 1. Add `_posts/YYYY-MM-DD-short-title.md` with the front matter above.
