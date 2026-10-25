@@ -29,6 +29,7 @@ and (where there is code) tests and a check gate.
 
 | Guide | Topic |
 | --- | --- |
+| [github-actions-devops-guide](https://github.com/jericho3110/github-actions-devops-guide) | GitHub Actions and DevOps, explained through this site's own automation |
 | [command-line-field-guide](https://github.com/jericho3110/command-line-field-guide) | Git, GitHub, regex and the shell, and keeping secrets out of history |
 | [claude-code-plugin-guide](https://github.com/jericho3110/claude-code-plugin-guide) | how Claude Code plugins work, and what in them runs code |
 | [vscode-extensions-guide](https://github.com/jericho3110/vscode-extensions-guide) | VS Code extensions: picks, how they work, staying safe |
