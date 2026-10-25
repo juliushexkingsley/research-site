@@ -45,7 +45,7 @@ def fetch(url: str) -> str | None:
         raise ValueError(f"refusing to fetch {url!r}: only our own public repos")
     req = urllib.request.Request(url, headers={"User-Agent": "research-site-briefing/0.1"})
     try:
-        with urllib.request.urlopen(req, timeout=30) as r:  # noqa: S310 - allow-listed https URL
+        with urllib.request.urlopen(req, timeout=30) as r:
             raw = r.read(MAX_BYTES + 1)
     except urllib.error.HTTPError as e:
         if e.code == 404:
@@ -85,9 +85,9 @@ def build(day: str, items: dict[str, list[str]], kev: tuple[str, list[str]] | No
           digest_url: str, kev_url: str) -> str:
     out = ["---", "layout: post", f'title: "Daily briefing: {day}"', "categories: briefing", "---", "",
            "{% raw %}", "",
-           "What's new since yesterday in AI, security, the economy and finance, from this site's "
-           f"automated collectors. Titles are the sources' own; follow the links before relying on any of them. "
-           f"Full lists: [AI and economy digest]({digest_url}), [KEV watch]({kev_url}).", ""]
+           ("What's new since yesterday in AI, security, the economy and finance, from this site's "
+            "automated collectors. Titles are the sources' own; follow the links before relying on any of them. "
+            f"Full lists: [AI and economy digest]({digest_url}), [KEV watch]({kev_url})."), ""]
     seen: set[str] = set()
     for heading, topics in SECTIONS:
         lines = [ln for t in topics for ln in items.get(t, []) if not (ln in seen or seen.add(ln))]
