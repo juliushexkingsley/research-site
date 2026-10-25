@@ -1,0 +1,19 @@
+# Jekyll settings. GitHub Pages builds the site from this repo; nothing to install locally.
+title: jericho3110 · Research Notes
+description: >-
+  Public, sourced research and learning: AI and its economy, cybersecurity with a focus
+  on AI security, energy, and the foundations of the sciences.
+baseurl: /research-site
+url: https://jericho3110.github.io
+theme: minima
+github_username: jericho3110
+permalink: /:year/:month/:day/:title/
+minima:
+  skin: auto            # light or dark, following the reader's system setting
+header_pages:
+  - research.md
+  - about.md
+exclude:
+  - README.md
+  - CHANGELOG.md
+  - LICENSE
