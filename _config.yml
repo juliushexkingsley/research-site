@@ -17,6 +17,7 @@ header_pages:
   - how-it-works.md
   - about.md
 exclude:
+  - docs/
   - scripts/
   - tests/
   - README.md

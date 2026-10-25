@@ -33,6 +33,8 @@ a feed can never run Liquid template code. No AI model, no secrets. The
 workflow has `contents: write` and `pages: write` only, with actions
 pinned to commit SHAs.
 
+How to read, share or extend the updates: [docs/STAYING_CURRENT.md](docs/STAYING_CURRENT.md).
+
 ## Writing a post
 
 1. Add `_posts/YYYY-MM-DD-short-title.md` with the front matter above.
