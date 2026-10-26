@@ -30,7 +30,8 @@ SECTIONS = [  # (heading, digest topics) in reading order
     ("Economy and finance", ["economy", "finance"]),
     ("Robotics", ["robotics"]),
     ("Crypto and blockchain", ["crypto"]),
-    ("Countries", ["united_states", "china", "european_union", "philippines"]),
+    ("Countries", ["united_states", "china", "european_union", "germany", "france", "united_kingdom",
+                   "russia", "japan", "south_korea", "india", "gulf", "philippines"]),  # all 12 ai-research tags
 ]
 # exactly the line ai-research's report._line writes: date · source · [escaped title](<plain url>)
 DIGEST_LINE = re.compile(r"- \d{4}-\d{2}-\d{2} · [a-z0-9\\_]{1,60} · \[(?:[^\[\]<>]|\\[\[\]<>])+\]\(<https?://[^<>\s]+>\)")
