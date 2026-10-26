@@ -22,3 +22,9 @@ agents, value and speed]({{ "/meta/ai-models/" | relative_url }}); all
 fields: [the metas]({{ "/meta/" | relative_url }})).
 
 {% include tierlist.html data=site.data.meta.ai_models limit=6 %}
+
+## Patch notes
+
+What changed in the metas lately ([all patch notes]({{ "/meta/patch-notes/" | relative_url }})):
+
+{% include patch_notes.html limit=3 %}

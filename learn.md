@@ -41,6 +41,14 @@ The core of five subjects, ten topics each, all with free resources
 calculus, then probability and statistics (needed for AI, security and
 economics), then chemistry, biology and social studies.
 
+## Engineering
+
+Ten topics to master for each of seven branches (mechanical, electrical,
+aerospace, civil, chemical, biomedical, software) and the software side
+of robotics ([track](https://github.com/jericho3110/polymath-foundations#engineering),
+[resources](https://github.com/jericho3110/polymath-foundations/blob/main/RESOURCES.md#engineering)).
+Calculus and physics come first for every branch.
+
 ## Finance
 
 What to master for investment banking, private equity, trading and

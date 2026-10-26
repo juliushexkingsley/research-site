@@ -26,7 +26,7 @@ a Pages build by itself). `jekyll-feed` publishes every post at
 
 ```text
 python scripts/briefing.py --dry-run     # print today's briefing
-python -m unittest discover -s tests     # 11 tests, no network
+python -m unittest discover -s tests     # 18 tests, no network
 ```
 
 Security: the script fetches only `raw.githubusercontent.com/jericho3110/{ai-research,cybersecurity-research}/main/`,
@@ -59,6 +59,22 @@ python scripts/models.py --from-file saved.json      # build from a saved respon
 Security: fetches one fixed URL with a size and page cap; the key lives only
 in the Actions secret and the environment; numbers out of range and control
 characters are dropped; the template escapes every value.
+
+### The cybersecurity meta and patch notes
+
+The same workflow runs `scripts/kev_meta.py` (vendors tiered by CISA KEV
+additions in the last 90 days: S = half the top count or more, A = a
+third, B = at least 2; from CISA's public feed, no key) and then
+`scripts/patch_notes.py`, which compares every `_data/meta/*.json` with
+its last copy in `_meta_snapshots/` and logs what entered, moved, left
+or became #1 to `_data/patch_notes.json`, newest first. Pushing a hand
+edit to `_data/meta/` runs the patch notes too. Pages: `/meta/cybersecurity/`,
+`/meta/patch-notes/`; the latest notes are on the front page.
+
+```text
+python scripts/kev_meta.py --dry-run      # the cybersecurity meta from today's catalog
+python scripts/patch_notes.py --dry-run   # what would be logged, without writing
+```
 
 How to read, share or extend the updates: [docs/STAYING_CURRENT.md](docs/STAYING_CURRENT.md).
 

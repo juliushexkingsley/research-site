@@ -1,0 +1,369 @@
+{
+ "title": "Programming languages",
+ "as_of": "2026-10-25",
+ "source": "TIOBE (Oct 2026), Stack Overflow Developer Survey 2026, GitHub Octoverse 2025, RedMonk (Jan 2026)",
+ "source_url": "https://jericho3110.github.io/research-site/meta/programming-languages/#sources",
+ "index_version": "",
+ "method": "Editorial tiers from four public rankings: S = top 10 in most of them; A = top 15 and the standard for a big field; B = the leader of a niche; C = legacy or specialist, still paid. T = TIOBE rank, SO = Stack Overflow usage rank.",
+ "tiers": [
+  {
+   "tier": "S",
+   "range": "dominant",
+   "items": [
+    {
+     "name": "Python",
+     "by": "AI, data, automation, backend",
+     "score": "T1 · SO4"
+    },
+    {
+     "name": "JavaScript",
+     "by": "the web, everywhere",
+     "score": "T6 · SO1"
+    },
+    {
+     "name": "TypeScript",
+     "by": "web apps, Node; #1 on GitHub (2025)",
+     "score": "SO6"
+    },
+    {
+     "name": "Java",
+     "by": "enterprise backend, Android legacy",
+     "score": "T4 · SO7"
+    },
+    {
+     "name": "C#",
+     "by": ".NET backend, Unity games",
+     "score": "T5 · SO8"
+    },
+    {
+     "name": "SQL",
+     "by": "every database",
+     "score": "T9 · SO2"
+    }
+   ]
+  },
+  {
+   "tier": "A",
+   "range": "core",
+   "items": [
+    {
+     "name": "C",
+     "by": "OS, embedded, security research",
+     "score": "T2 · SO11"
+    },
+    {
+     "name": "C++",
+     "by": "games, browsers, HPC, trading",
+     "score": "T3 · SO10"
+    },
+    {
+     "name": "Bash/Shell",
+     "by": "Linux, DevOps, glue",
+     "score": "SO5"
+    },
+    {
+     "name": "Go",
+     "by": "cloud infra, CLIs, servers",
+     "score": "T11 · SO14"
+    },
+    {
+     "name": "Rust",
+     "by": "safe systems code, rising",
+     "score": "T10 · SO12"
+    },
+    {
+     "name": "PHP",
+     "by": "WordPress and the classic web",
+     "score": "T12 · SO13"
+    }
+   ]
+  },
+  {
+   "tier": "B",
+   "range": "niche",
+   "items": [
+    {
+     "name": "PowerShell",
+     "by": "Windows administration",
+     "score": "SO9"
+    },
+    {
+     "name": "Kotlin",
+     "by": "Android",
+     "score": "SO15"
+    },
+    {
+     "name": "Swift",
+     "by": "Apple platforms",
+     "score": "T14 · SO18"
+    },
+    {
+     "name": "R",
+     "by": "statistics, research",
+     "score": "T8 · SO21"
+    },
+    {
+     "name": "Lua",
+     "by": "game scripting, embedding",
+     "score": "SO16"
+    },
+    {
+     "name": "Dart",
+     "by": "Flutter apps",
+     "score": "SO20"
+    },
+    {
+     "name": "Ruby",
+     "by": "Rails web apps",
+     "score": "SO19"
+    }
+   ]
+  },
+  {
+   "tier": "C",
+   "range": "legacy",
+   "items": [
+    {
+     "name": "Visual Basic",
+     "by": "Office and old business apps",
+     "score": "T7"
+    },
+    {
+     "name": "Fortran",
+     "by": "scientific computing",
+     "score": "T13"
+    },
+    {
+     "name": "COBOL",
+     "by": "banks and governments",
+     "score": "T16"
+    },
+    {
+     "name": "Assembly",
+     "by": "reverse engineering, exploits",
+     "score": "SO17"
+    },
+    {
+     "name": "Julia",
+     "by": "scientific computing, rising",
+     "score": "T18"
+    },
+    {
+     "name": "MATLAB",
+     "by": "engineering, signal processing",
+     "score": "T20"
+    }
+   ]
+  }
+ ],
+ "lists": [
+  {
+   "title": "Web",
+   "measure": "frontend and full-stack",
+   "items": [
+    {
+     "name": "TypeScript",
+     "by": "default for new apps",
+     "score": ""
+    },
+    {
+     "name": "JavaScript",
+     "by": "runs in every browser",
+     "score": ""
+    },
+    {
+     "name": "HTML/CSS",
+     "by": "markup, SO3",
+     "score": ""
+    }
+   ]
+  },
+  {
+   "title": "Backend",
+   "measure": "servers and APIs",
+   "items": [
+    {
+     "name": "Python",
+     "by": "",
+     "score": ""
+    },
+    {
+     "name": "Java",
+     "by": "",
+     "score": ""
+    },
+    {
+     "name": "C#",
+     "by": "",
+     "score": ""
+    },
+    {
+     "name": "Go",
+     "by": "",
+     "score": ""
+    },
+    {
+     "name": "TypeScript",
+     "by": "Node",
+     "score": ""
+    }
+   ]
+  },
+  {
+   "title": "AI and data",
+   "measure": "models, pipelines, analysis",
+   "items": [
+    {
+     "name": "Python",
+     "by": "the AI default",
+     "score": ""
+    },
+    {
+     "name": "SQL",
+     "by": "",
+     "score": ""
+    },
+    {
+     "name": "R",
+     "by": "statistics",
+     "score": ""
+    },
+    {
+     "name": "C++",
+     "by": "inference engines",
+     "score": ""
+    }
+   ]
+  },
+  {
+   "title": "Systems and infrastructure",
+   "measure": "OS, cloud, tooling",
+   "items": [
+    {
+     "name": "Rust",
+     "by": "",
+     "score": ""
+    },
+    {
+     "name": "C",
+     "by": "",
+     "score": ""
+    },
+    {
+     "name": "C++",
+     "by": "",
+     "score": ""
+    },
+    {
+     "name": "Go",
+     "by": "",
+     "score": ""
+    }
+   ]
+  },
+  {
+   "title": "Mobile",
+   "measure": "phone apps",
+   "items": [
+    {
+     "name": "Kotlin",
+     "by": "Android",
+     "score": ""
+    },
+    {
+     "name": "Swift",
+     "by": "iOS",
+     "score": ""
+    },
+    {
+     "name": "Dart",
+     "by": "Flutter, both",
+     "score": ""
+    }
+   ]
+  },
+  {
+   "title": "Games",
+   "measure": "engines and scripting",
+   "items": [
+    {
+     "name": "C++",
+     "by": "Unreal",
+     "score": ""
+    },
+    {
+     "name": "C#",
+     "by": "Unity",
+     "score": ""
+    },
+    {
+     "name": "GDScript",
+     "by": "Godot, SO23",
+     "score": ""
+    },
+    {
+     "name": "Lua",
+     "by": "",
+     "score": ""
+    }
+   ]
+  },
+  {
+   "title": "Security",
+   "measure": "research, tooling, exploits",
+   "items": [
+    {
+     "name": "Python",
+     "by": "tools and automation",
+     "score": ""
+    },
+    {
+     "name": "C",
+     "by": "where memory bugs live",
+     "score": ""
+    },
+    {
+     "name": "Bash and PowerShell",
+     "by": "living off the land",
+     "score": ""
+    },
+    {
+     "name": "Assembly",
+     "by": "reversing",
+     "score": ""
+    },
+    {
+     "name": "Go",
+     "by": "modern offensive tools",
+     "score": ""
+    }
+   ]
+  },
+  {
+   "title": "Rising",
+   "measure": "momentum in the data",
+   "items": [
+    {
+     "name": "TypeScript",
+     "by": "passed Python on GitHub (Octoverse 2025)",
+     "score": ""
+    },
+    {
+     "name": "Rust",
+     "by": "up to SO12",
+     "score": ""
+    },
+    {
+     "name": "Julia",
+     "by": "TIOBE 30 to 18 in a year",
+     "score": ""
+    },
+    {
+     "name": "Dart",
+     "by": "TIOBE 41 to 27 in a month",
+     "score": ""
+    }
+   ]
+  }
+ ]
+}

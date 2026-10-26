@@ -3,6 +3,9 @@
 ## 2026-10-26
 
 ### Added
+- `/meta/cybersecurity/` from `scripts/kev_meta.py`: vendors tiered by CISA KEV additions in the last 90 days, plus most exploited products, ransomware links and the newest entries; daily, automatic; 3 tests.
+- **Patch notes**: `scripts/patch_notes.py` logs every meta change (new #1, entries, tier moves, exits) to `_data/patch_notes.json`; `/meta/patch-notes/`, latest notes on the front page and the Meta hub; runs daily and on pushes that edit a meta; 4 tests.
+- Learn page: Engineering track.
 - `/learn/`: one page for every learning path (polymath foundations by subject, finance, cybersecurity and security research, building software) with the study method, linking to the repos' checklists and `RESOURCES.md`; in the menu, the front page and the research index.
 
 ## 2026-10-25 (meta)

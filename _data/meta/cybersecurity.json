@@ -1,0 +1,268 @@
+{
+ "title": "Cybersecurity: what attackers exploit",
+ "as_of": "2026-10-26",
+ "source": "CISA Known Exploited Vulnerabilities catalog",
+ "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+ "index_version": "2026.10.23",
+ "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (101 entries), relative to the most-exploited vendor; 34 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
+ "tiers": [
+  {
+   "tier": "S",
+   "range": "4+",
+   "items": [
+    {
+     "name": "Microsoft",
+     "by": "Windows",
+     "score": "8"
+    },
+    {
+     "name": "Cisco",
+     "by": "Secure Email Gateway",
+     "score": "7"
+    },
+    {
+     "name": "Citrix",
+     "by": "NetScaler",
+     "score": "5"
+    },
+    {
+     "name": "Linux",
+     "by": "Kernel",
+     "score": "5"
+    },
+    {
+     "name": "JFrog",
+     "by": "Artifactory",
+     "score": "4"
+    },
+    {
+     "name": "Plex",
+     "by": "Media Server",
+     "score": "4"
+    }
+   ]
+  },
+  {
+   "tier": "A",
+   "range": "3",
+   "items": [
+    {
+     "name": "Fortinet",
+     "by": "Multiple Products",
+     "score": "3"
+    },
+    {
+     "name": "Google",
+     "by": "Chromium V8",
+     "score": "3"
+    },
+    {
+     "name": "MikroTik",
+     "by": "RouterOS",
+     "score": "3"
+    },
+    {
+     "name": "N-able",
+     "by": "N-central",
+     "score": "3"
+    }
+   ]
+  },
+  {
+   "tier": "B",
+   "range": "2",
+   "items": [
+    {
+     "name": "Adobe",
+     "by": "Commerce and Magento",
+     "score": "2"
+    },
+    {
+     "name": "Ahsay",
+     "by": "AhsayCBS",
+     "score": "2"
+    },
+    {
+     "name": "Apache",
+     "by": "Struts",
+     "score": "2"
+    },
+    {
+     "name": "Apple",
+     "by": "Multiple Products",
+     "score": "2"
+    },
+    {
+     "name": "Arista",
+     "by": "VeloCloud Orchestrator",
+     "score": "2"
+    },
+    {
+     "name": "Check Point",
+     "by": "Multiple Products",
+     "score": "2"
+    },
+    {
+     "name": "PaperCut",
+     "by": "NG/MF",
+     "score": "2"
+    },
+    {
+     "name": "Red Hat",
+     "by": "Automatic Bug Reporting Tool",
+     "score": "2"
+    },
+    {
+     "name": "SonicWall",
+     "by": "SMA1000 Appliances",
+     "score": "2"
+    },
+    {
+     "name": "TrueConf",
+     "by": "Server",
+     "score": "2"
+    },
+    {
+     "name": "Zammad GmbH",
+     "by": "Zammad",
+     "score": "2"
+    }
+   ]
+  }
+ ],
+ "lists": [
+  {
+   "title": "Most exploited products",
+   "measure": "KEV additions, last 90 days",
+   "items": [
+    {
+     "name": "Linux Kernel",
+     "by": "",
+     "score": "5"
+    },
+    {
+     "name": "Plex Media Server",
+     "by": "",
+     "score": "4"
+    },
+    {
+     "name": "Citrix NetScaler",
+     "by": "",
+     "score": "4"
+    },
+    {
+     "name": "JFrog Artifactory",
+     "by": "",
+     "score": "4"
+    },
+    {
+     "name": "Microsoft Windows",
+     "by": "",
+     "score": "3"
+    },
+    {
+     "name": "MikroTik RouterOS",
+     "by": "",
+     "score": "3"
+    },
+    {
+     "name": "N-able N-central",
+     "by": "",
+     "score": "3"
+    },
+    {
+     "name": "Arista VeloCloud Orchestrator",
+     "by": "",
+     "score": "2"
+    },
+    {
+     "name": "Fortinet Multiple Products",
+     "by": "",
+     "score": "2"
+    },
+    {
+     "name": "Cisco Secure Email Gateway",
+     "by": "",
+     "score": "2"
+    }
+   ]
+  },
+  {
+   "title": "Used by ransomware",
+   "measure": "vendors with KEV entries tied to ransomware campaigns",
+   "items": [
+    {
+     "name": "Broadcom",
+     "by": "",
+     "score": "1"
+    },
+    {
+     "name": "JetBrains",
+     "by": "",
+     "score": "1"
+    },
+    {
+     "name": "Cisco",
+     "by": "",
+     "score": "1"
+    }
+   ]
+  },
+  {
+   "title": "Newest exploited",
+   "measure": "latest KEV additions",
+   "items": [
+    {
+     "name": "CVE-2026-114625",
+     "by": "Arista VeloCloud Orchestrator",
+     "score": "2026-10-23"
+    },
+    {
+     "name": "CVE-2026-110447",
+     "by": "Collabora Collabora Online – Built-in CODE Server",
+     "score": "2026-10-23"
+    },
+    {
+     "name": "CVE-2026-96656",
+     "by": "Plex Media Server",
+     "score": "2026-10-20"
+    },
+    {
+     "name": "CVE-2026-96655",
+     "by": "Plex Media Server",
+     "score": "2026-10-20"
+    },
+    {
+     "name": "CVE-2026-96654",
+     "by": "Plex Media Server",
+     "score": "2026-10-20"
+    },
+    {
+     "name": "CVE-2026-96652",
+     "by": "Plex Media Server",
+     "score": "2026-10-20"
+    },
+    {
+     "name": "CVE-2026-110936",
+     "by": "Siemens Software Center",
+     "score": "2026-10-20"
+    },
+    {
+     "name": "CVE-2026-106931",
+     "by": "EG Secure Solutions SiteGuard Server Edition",
+     "score": "2026-10-20"
+    },
+    {
+     "name": "CVE-2026-102764",
+     "by": "BeyondTrust Remote Support",
+     "score": "2026-10-16"
+    },
+    {
+     "name": "CVE-2025-61624",
+     "by": "Fortinet Multiple Products",
+     "score": "2026-10-16"
+    }
+   ]
+  }
+ ]
+}

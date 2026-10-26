@@ -25,3 +25,4 @@ exclude:
   - README.md
   - CHANGELOG.md
   - LICENSE
+  - _meta_snapshots/

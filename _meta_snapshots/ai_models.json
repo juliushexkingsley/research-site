@@ -1,0 +1,304 @@
+{
+ "title": "AI models",
+ "as_of": "2026-10-25",
+ "source": "Artificial Analysis Intelligence Index",
+ "source_url": "https://artificialanalysis.ai/leaderboards/models",
+ "index_version": "",
+ "method": "Each model family's best variant, tiered by how far it scores below the current leader.",
+ "tiers": [
+  {
+   "tier": "SSS",
+   "range": "54+",
+   "items": [
+    {
+     "name": "Claude Opus 5.5",
+     "by": "Anthropic",
+     "score": "58"
+    },
+    {
+     "name": "Claude Sonnet 5.5",
+     "by": "Anthropic",
+     "score": "56"
+    },
+    {
+     "name": "Muse Wonder Full",
+     "by": "Meta",
+     "score": "56"
+    },
+    {
+     "name": "Kimi K3.1 Pro",
+     "by": "Kimi",
+     "score": "55"
+    }
+   ]
+  },
+  {
+   "tier": "SS",
+   "range": "50–53",
+   "items": [
+    {
+     "name": "Claude Fable 5.1",
+     "by": "Anthropic",
+     "score": "53"
+    },
+    {
+     "name": "GPT-6 Astra",
+     "by": "OpenAI",
+     "score": "53"
+    },
+    {
+     "name": "Gemini 4 Argon",
+     "by": "Google",
+     "score": "53"
+    },
+    {
+     "name": "GPT-6.1 Sol",
+     "by": "OpenAI",
+     "score": "52"
+    },
+    {
+     "name": "Muse Wonder",
+     "by": "Meta",
+     "score": "52"
+    }
+   ]
+  },
+  {
+   "tier": "S",
+   "range": "43–49",
+   "items": [
+    {
+     "name": "Grok 4.7",
+     "by": "SpaceXAI",
+     "score": "46"
+    },
+    {
+     "name": "MiMo-V2.6-Pro",
+     "by": "Xiaomi",
+     "score": "46"
+    },
+    {
+     "name": "DeepSeek V4.1 Flash 1017",
+     "by": "DeepSeek",
+     "score": "45"
+    },
+    {
+     "name": "GLM-5.3",
+     "by": "Z AI",
+     "score": "45"
+    },
+    {
+     "name": "Qwen3.8 Max 0902",
+     "by": "Alibaba",
+     "score": "45"
+    },
+    {
+     "name": "Ling 3.1 Flash 1019",
+     "by": "InclusionAI",
+     "score": "44"
+    },
+    {
+     "name": "Step 5 Preview",
+     "by": "StepFun",
+     "score": "44"
+    },
+    {
+     "name": "Claude Haiku 5.5",
+     "by": "Anthropic",
+     "score": "43"
+    },
+    {
+     "name": "MiniMax-M3.1-Flash",
+     "by": "MiniMax",
+     "score": "43"
+    }
+   ]
+  },
+  {
+   "tier": "A",
+   "range": "38–42",
+   "items": [
+    {
+     "name": "GLM-5.3-Flash",
+     "by": "Z AI",
+     "score": "42"
+    },
+    {
+     "name": "GPT-5.6 Terra",
+     "by": "OpenAI",
+     "score": "42"
+    },
+    {
+     "name": "Gemini 3.8 Flash",
+     "by": "Google",
+     "score": "41"
+    },
+    {
+     "name": "Ling 3.1 Flash",
+     "by": "InclusionAI",
+     "score": "41"
+    },
+    {
+     "name": "Qwen3.8 2.4T A95B",
+     "by": "Alibaba",
+     "score": "40"
+    },
+    {
+     "name": "Qwen3.8-Flash-Next",
+     "by": "Alibaba",
+     "score": "40"
+    },
+    {
+     "name": "Muse Spark Open",
+     "by": "Meta",
+     "score": "39"
+    },
+    {
+     "name": "GPT-6 Luna",
+     "by": "OpenAI",
+     "score": "38"
+    },
+    {
+     "name": "MiMo-V2.6-Flash",
+     "by": "Xiaomi",
+     "score": "38"
+    },
+    {
+     "name": "Mistral Large 4 Preview",
+     "by": "Mistral",
+     "score": "38"
+    }
+   ]
+  },
+  {
+   "tier": "B",
+   "range": "30–37",
+   "items": [
+    {
+     "name": "DeepSeek V4 Pro 0813",
+     "by": "DeepSeek",
+     "score": "36"
+    },
+    {
+     "name": "DeepSeek V4 Flash Vision",
+     "by": "DeepSeek",
+     "score": "35"
+    },
+    {
+     "name": "JT-4.1 Flash 236B A21B",
+     "by": "China Mobile",
+     "score": "34"
+    },
+    {
+     "name": "Qwen3.8 27B",
+     "by": "Alibaba",
+     "score": "34"
+    },
+    {
+     "name": "K2 Horizon 375B A23B",
+     "by": "Institute of Foundation Models",
+     "score": "31"
+    },
+    {
+     "name": "Beam 1.0",
+     "by": "Reflection",
+     "score": "30"
+    },
+    {
+     "name": "Gemini 3.1 Pro Preview",
+     "by": "Google",
+     "score": "30"
+    }
+   ]
+  },
+  {
+   "tier": "C",
+   "range": "23–29",
+   "items": [
+    {
+     "name": "MiniMax-M3",
+     "by": "MiniMax",
+     "score": "29"
+    },
+    {
+     "name": "Quasar 438B",
+     "by": "Multiverse Computing",
+     "score": "27"
+    },
+    {
+     "name": "Solar Pro 4",
+     "by": "Upstage",
+     "score": "27"
+    },
+    {
+     "name": "Apodex 1.1",
+     "by": "Apodex",
+     "score": "26"
+    },
+    {
+     "name": "GPT-5.5 Instant",
+     "by": "OpenAI",
+     "score": "26"
+    },
+    {
+     "name": "Inkling Small",
+     "by": "Thinking Machines",
+     "score": "26"
+    },
+    {
+     "name": "Kimi K2.7 Code",
+     "by": "Kimi",
+     "score": "26"
+    },
+    {
+     "name": "Nemotron 3.5 Super VL",
+     "by": "NVIDIA",
+     "score": "26"
+    },
+    {
+     "name": "Hy3",
+     "by": "Tencent",
+     "score": "25"
+    },
+    {
+     "name": "Inkling",
+     "by": "Thinking Machines",
+     "score": "25"
+    },
+    {
+     "name": "K2 Horizon MoVA 36B A4B",
+     "by": "Institute of Foundation Models",
+     "score": "25"
+    },
+    {
+     "name": "Ling-3.0-flash-VL",
+     "by": "InclusionAI",
+     "score": "25"
+    },
+    {
+     "name": "Qwen3.7 Plus",
+     "by": "Alibaba",
+     "score": "25"
+    },
+    {
+     "name": "Solar Mini 4",
+     "by": "Upstage",
+     "score": "24"
+    },
+    {
+     "name": "Ling-3.0-flash-Fin",
+     "by": "InclusionAI",
+     "score": "23"
+    },
+    {
+     "name": "Nemotron 3 Ultra",
+     "by": "NVIDIA",
+     "score": "23"
+    }
+   ]
+  }
+ ],
+ "lists": [],
+ "count": 51,
+ "note": "Seeded by hand from the public leaderboard on 2026-10-25 (scores marked with an asterisk there are left out). Coding, agent, value and speed rankings appear after the first automatic update."
+}

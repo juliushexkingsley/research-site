@@ -1,0 +1,23 @@
+{%- comment -%}
+  The metas' patch notes, newest first:  {% include patch_notes.html limit=5 %}
+  Every value is HTML-escaped (it comes from API data and curated files).
+{%- endcomment -%}
+<style>
+.pn-entry { border-left: 3px solid rgba(128,128,128,.5); padding: .1rem 0 .1rem .75rem; margin: 0 0 1rem; }
+.pn-entry h4 { margin: 0 0 .25rem; }
+.pn-entry ul { margin: 0; list-style: none; padding-left: 0; }
+.pn-k { display: inline-block; min-width: 4.2rem; font-size: .75rem; font-weight: 700; text-transform: uppercase; }
+.pn-leader, .pn-new { color: #16a34a; } .pn-up { color: #2563eb; } .pn-down { color: #d97706; } .pn-out { color: #dc2626; } .pn-launch { color: #9333ea; }
+</style>
+{%- assign entries = site.data.patch_notes -%}
+{%- if include.limit -%}{%- assign entries = site.data.patch_notes | slice: 0, include.limit -%}{%- endif -%}
+{%- for e in entries %}
+<div class="pn-entry">
+  <h4>{{ e.date | escape }} · <a href="{{ '/meta/' | append: e.meta | replace: '_', '-' | append: '/' | relative_url }}">{{ e.title | escape }}</a></h4>
+  <ul>
+  {%- for c in e.changes %}
+    <li><span class="pn-k pn-{{ c.kind | escape }}">{% case c.kind %}{% when 'up' %}▲ up{% when 'down' %}▼ down{% when 'new' %}+ new{% when 'out' %}− out{% when 'leader' %}★ #1{% else %}launch{% endcase %}</span> {{ c.name | escape }}: {{ c.text | escape }}</li>
+  {%- endfor %}
+  </ul>
+</div>
+{%- endfor %}

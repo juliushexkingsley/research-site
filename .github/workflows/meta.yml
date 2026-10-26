@@ -1,13 +1,18 @@
-# Every day: refresh the AI model meta (tier list + category rankings) from Artificial Analysis.
-name: AI model meta
+# Every day: refresh the automatic metas (AI models, cybersecurity), then write patch notes for every
+# meta. A push that edits a meta by hand also gets patch notes (pushes by this workflow's own token
+# don't trigger workflows, so there is no loop).
+name: metas
 
 on:
   schedule:
     - cron: "47 22 * * *"    # 22:47 UTC = 06:47 Philippines, before the daily briefing (23:07)
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["_data/meta/**"]
 
 permissions:
-  contents: write            # commit _data/meta/ai_models.json
+  contents: write            # commit the meta data, patch notes and snapshots
   pages: write               # ask GitHub Pages to rebuild
 
 concurrency:
@@ -25,16 +30,20 @@ jobs:
           python-version: "3.12"
       - run: python -m unittest discover -s tests
       - run: python scripts/models.py
+        if: github.event_name != 'push'
         env:
           AA_API_KEY: ${{ secrets.AA_API_KEY }}   # free key from artificialanalysis.ai; unset = no change
+      - run: python scripts/kev_meta.py
+        if: github.event_name != 'push'
+      - run: python scripts/patch_notes.py
       - name: commit and rebuild
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add _data/meta/ai_models.json
+          git add _data/meta _data/patch_notes.json _meta_snapshots
           if git diff --cached --quiet; then echo "no change"; exit 0; fi
-          git commit -m "Update the AI model meta for $(date -u +%F)"
+          git commit -m "Update the metas for $(date -u +%F)"
           git push
           gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" --silent
