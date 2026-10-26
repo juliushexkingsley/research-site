@@ -5,11 +5,11 @@ and how to share it, without opening a security hole. Written 2026-10-25.
 
 ## What runs today
 
-| When (PH time) | Job | Output |
+| When (UTC) | Job | Output |
 | --- | --- | --- |
-| 06:17 | ai-research collector (25 feeds: AI, economy, finance, security) | daily digest |
-| 06:37 | cybersecurity-research KEV watch | exploited vulnerabilities, AI first |
-| 07:07 | this site | "Daily briefing" post + RSS feed (`/feed.xml`) |
+| 22:17 | ai-research collector (25 feeds: AI, economy, finance, security) | daily digest |
+| 22:37 | cybersecurity-research KEV watch | exploited vulnerabilities, AI first |
+| 23:07 | this site | "Daily briefing" post + RSS feed (`/feed.xml`) |
 
 ## Ways to read and share it
 

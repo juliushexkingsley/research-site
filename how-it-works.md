@@ -4,14 +4,14 @@ title: How it stays current
 permalink: /how-it-works/
 ---
 
-Three automated jobs run every morning (Philippine time), then a person
+Three automated jobs run every day (times in UTC), then a person
 reads and writes the research notes. No AI model writes anything here on
 its own.
 
 ```text
- 06:17  ai-research          reads 25 news feeds (AI, economy, finance, security) → daily digest
- 06:37  cybersecurity-research reads CISA's exploited-vulnerability catalog     → KEV watch
- 07:07  this site             takes the best of both                           → "Daily briefing" post
+ 22:17  ai-research          reads 25 news feeds (AI, economy, finance, security) → daily digest
+ 22:37  cybersecurity-research reads CISA's exploited-vulnerability catalog     → KEV watch
+ 23:07  this site             takes the best of both                           → "Daily briefing" post
 ```
 
 ## Follow along

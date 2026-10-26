@@ -5,7 +5,7 @@ name: metas
 
 on:
   schedule:
-    - cron: "47 22 * * *"    # 22:47 UTC = 06:47 Philippines, before the daily briefing (23:07)
+    - cron: "47 22 * * *"    # 22:47 UTC, before the daily briefing (23:07)
   workflow_dispatch:
   push:
     branches: [main]

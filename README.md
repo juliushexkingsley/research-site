@@ -15,7 +15,7 @@ Built by GitHub Pages with Jekyll and the `minima` theme: there is nothing to bu
 
 ## Automation
 
-Every day at 07:07 Philippine time, [`.github/workflows/briefing.yml`](.github/workflows/briefing.yml)
+Every day at 23:07 UTC, [`.github/workflows/briefing.yml`](.github/workflows/briefing.yml)
 runs `scripts/briefing.py`: it reads the day's digest from
 [ai-research](https://github.com/jericho3110/ai-research) and the KEV watch from
 [cybersecurity-research](https://github.com/jericho3110/cybersecurity-research),
@@ -38,7 +38,7 @@ pinned to commit SHAs.
 
 ### The AI model meta
 
-Every day at 06:47 Philippine time, [`.github/workflows/meta.yml`](.github/workflows/meta.yml)
+Every day at 22:47 UTC, [`.github/workflows/meta.yml`](.github/workflows/meta.yml)
 runs `scripts/models.py`: it reads the [Artificial Analysis](https://artificialanalysis.ai/)
 free API, keeps each model family's best variant, tiers them by distance
 from the leader (SSS within 4 points, SS 8, S 15, A 20, B 28, C 35), ranks
