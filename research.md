@@ -13,7 +13,7 @@ and (where there is code) tests and a check gate.
 | --- | --- | --- |
 | [AI Research](https://github.com/jericho3110/ai-research) | a monitor of the AI economy: 12 countries (US vs China compared), frontier models, money, leaders' views, startups, robotics, AI and blockchain, AI security; a daily news digest | daily (automated) + monthly notes |
 | [Cybersecurity Research](https://github.com/jericho3110/cybersecurity-research) | from fundamentals to AI security: a roadmap, nine modules, an AI security track, and a daily watch of exploited vulnerabilities (CISA KEV) | daily (automated) + as modules grow |
-| [Energy Research](https://github.com/jericho3110/energy-research) | the energy industry: how power is made and sold, AI's demand for it (IEA), the Philippine market, and where a small company can start | as it grows |
+| [Energy Research](https://github.com/jericho3110/energy-research) | the energy industry: how power is made and sold, AI's demand for it (IEA), an emerging-market case study, and where a small company can start | as it grows |
 | [Polymath Foundations](https://github.com/jericho3110/polymath-foundations) | 50 core topics across math, physics, chemistry, biology and social studies, plus finance, with free resources for every topic ([Learn]({{ "/learn/" | relative_url }})) | as topics are studied |
 
 ## Learning projects
