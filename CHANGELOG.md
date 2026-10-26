@@ -7,6 +7,7 @@
 - `scripts/models.py` + `.github/workflows/meta.yml`: daily update from the Artificial Analysis free API (needs the `AA_API_KEY` secret); 6 tests.
 - `_includes/tierlist.html`: one escaped template for every meta.
 - Seed data from the public leaderboard (2026-10-25), asterisked scores left out.
+- `/meta/programming-languages/`: editorial tiers (S dominant to C legacy) from TIOBE Oct 2026, Stack Overflow 2026, Octoverse 2025 and RedMonk Jan 2026, with each language's ranks shown, the go-to languages per field, and what's rising.
 
 ## [0.2.0] - 2026-10-25
 

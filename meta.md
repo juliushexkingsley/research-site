@@ -12,6 +12,7 @@ a glance where to put your time.
 | Meta | What it ranks | Updates |
 | --- | --- | --- |
 | [AI models]({{ "/meta/ai-models/" | relative_url }}) | the strongest models, plus the best for coding, agents, value, speed | daily, automatic |
+| [Programming languages]({{ "/meta/programming-languages/" | relative_url }}) | dominant, core, niche and legacy languages; the go-to language for each field; what's rising | monthly, by hand |
 
 **How to use the metas:** the top tier is what wins *now*; the notes
 say what is rising or fading. A meta tells you where the field is, not
