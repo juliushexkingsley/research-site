@@ -15,6 +15,7 @@ plugins:
 header_pages:
   - research.md
   - meta.md
+  - learn.md
   - how-it-works.md
   - about.md
 exclude:

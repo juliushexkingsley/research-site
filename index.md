@@ -13,7 +13,7 @@ sources and code. Claims are labelled by the kind of source behind them
 (official, press, analysis, aggregator), and single-source claims are
 marked, so you can check them yourself.
 
-**Start with:** [the research index]({{ "/research/" | relative_url }}).
+**Start with:** [the research index]({{ "/research/" | relative_url }}), or [Learn]({{ "/learn/" | relative_url }}) for the study paths and free resources.
 
 ## The AI model meta right now
 

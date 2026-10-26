@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-10-26
+
+### Added
+- `/learn/`: one page for every learning path (polymath foundations by subject, finance, cybersecurity and security research, building software) with the study method, linking to the repos' checklists and `RESOURCES.md`; in the menu, the front page and the research index.
+
 ## 2026-10-25 (meta)
 
 ### Added
