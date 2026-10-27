@@ -1,10 +1,10 @@
 {
  "title": "Cybersecurity: what attackers exploit",
- "as_of": "2026-10-26",
+ "as_of": "2026-10-27",
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "index_version": "2026.10.23",
- "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (101 entries), relative to the most-exploited vendor; 34 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
+ "index_version": "2026.10.26",
+ "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (103 entries), relative to the most-exploited vendor; 34 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
  "tiers": [
   {
    "tier": "S",
@@ -103,6 +103,11 @@
      "score": "2"
     },
     {
+     "name": "PHP Group",
+     "by": "PHP",
+     "score": "2"
+    },
+    {
      "name": "PaperCut",
      "by": "NG/MF",
      "score": "2"
@@ -171,17 +176,17 @@
      "score": "3"
     },
     {
+     "name": "PHP Group PHP",
+     "by": "",
+     "score": "2"
+    },
+    {
      "name": "Arista VeloCloud Orchestrator",
      "by": "",
      "score": "2"
     },
     {
      "name": "Fortinet Multiple Products",
-     "by": "",
-     "score": "2"
-    },
-    {
-     "name": "Cisco Secure Email Gateway",
      "by": "",
      "score": "2"
     }
@@ -212,6 +217,16 @@
    "title": "Newest exploited",
    "measure": "latest KEV additions",
    "items": [
+    {
+     "name": "CVE-2026-109619",
+     "by": "PHP Group PHP",
+     "score": "2026-10-26"
+    },
+    {
+     "name": "CVE-2026-109618",
+     "by": "PHP Group PHP",
+     "score": "2026-10-26"
+    },
     {
      "name": "CVE-2026-114625",
      "by": "Arista VeloCloud Orchestrator",
@@ -251,16 +266,6 @@
      "name": "CVE-2026-106931",
      "by": "EG Secure Solutions SiteGuard Server Edition",
      "score": "2026-10-20"
-    },
-    {
-     "name": "CVE-2026-102764",
-     "by": "BeyondTrust Remote Support",
-     "score": "2026-10-16"
-    },
-    {
-     "name": "CVE-2025-61624",
-     "by": "Fortinet Multiple Products",
-     "score": "2026-10-16"
     }
    ]
   }

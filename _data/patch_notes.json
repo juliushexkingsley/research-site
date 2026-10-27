@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-10-27",
+  "meta": "cybersecurity",
+  "title": "Cybersecurity: what attackers exploit",
+  "data_as_of": "2026-10-27",
+  "changes": [
+   {
+    "kind": "new",
+    "name": "PHP Group",
+    "text": "enters B"
+   }
+  ]
+ },
+ {
   "date": "2026-10-26",
   "meta": "ai_models",
   "title": "AI models",
