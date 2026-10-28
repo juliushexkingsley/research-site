@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-10-28",
+  "meta": "cybersecurity",
+  "title": "Cybersecurity: what attackers exploit",
+  "data_as_of": "2026-10-28",
+  "changes": [
+   {
+    "kind": "up",
+    "name": "Google",
+    "text": "A → S"
+   },
+   {
+    "kind": "up",
+    "name": "Adobe",
+    "text": "B → A"
+   }
+  ]
+ },
+ {
   "date": "2026-10-27",
   "meta": "cybersecurity",
   "title": "Cybersecurity: what attackers exploit",

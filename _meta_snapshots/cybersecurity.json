@@ -1,10 +1,10 @@
 {
  "title": "Cybersecurity: what attackers exploit",
- "as_of": "2026-10-27",
+ "as_of": "2026-10-28",
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "index_version": "2026.10.26",
- "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (103 entries), relative to the most-exploited vendor; 34 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
+ "index_version": "2026.10.27",
+ "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (104 entries), relative to the most-exploited vendor; 34 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
  "tiers": [
   {
    "tier": "S",
@@ -18,7 +18,7 @@
     {
      "name": "Cisco",
      "by": "Secure Email Gateway",
-     "score": "7"
+     "score": "6"
     },
     {
      "name": "Citrix",
@@ -29,6 +29,11 @@
      "name": "Linux",
      "by": "Kernel",
      "score": "5"
+    },
+    {
+     "name": "Google",
+     "by": "Chromium V8",
+     "score": "4"
     },
     {
      "name": "JFrog",
@@ -47,13 +52,13 @@
    "range": "3",
    "items": [
     {
-     "name": "Fortinet",
-     "by": "Multiple Products",
+     "name": "Adobe",
+     "by": "Commerce and Magento",
      "score": "3"
     },
     {
-     "name": "Google",
-     "by": "Chromium V8",
+     "name": "Fortinet",
+     "by": "Multiple Products",
      "score": "3"
     },
     {
@@ -72,11 +77,6 @@
    "tier": "B",
    "range": "2",
    "items": [
-    {
-     "name": "Adobe",
-     "by": "Commerce and Magento",
-     "score": "2"
-    },
     {
      "name": "Ahsay",
      "by": "AhsayCBS",
@@ -161,6 +161,11 @@
      "score": "4"
     },
     {
+     "name": "Adobe Commerce and Magento",
+     "by": "",
+     "score": "3"
+    },
+    {
      "name": "Microsoft Windows",
      "by": "",
      "score": "3"
@@ -184,11 +189,6 @@
      "name": "Arista VeloCloud Orchestrator",
      "by": "",
      "score": "2"
-    },
-    {
-     "name": "Fortinet Multiple Products",
-     "by": "",
-     "score": "2"
     }
    ]
   },
@@ -205,11 +205,6 @@
      "name": "JetBrains",
      "by": "",
      "score": "1"
-    },
-    {
-     "name": "Cisco",
-     "by": "",
-     "score": "1"
     }
    ]
   },
@@ -217,6 +212,16 @@
    "title": "Newest exploited",
    "measure": "latest KEV additions",
    "items": [
+    {
+     "name": "CVE-2026-48356",
+     "by": "Adobe Commerce and Magento",
+     "score": "2026-10-27"
+    },
+    {
+     "name": "CVE-2026-111497",
+     "by": "Google Brotli",
+     "score": "2026-10-27"
+    },
     {
      "name": "CVE-2026-109619",
      "by": "PHP Group PHP",
@@ -255,16 +260,6 @@
     {
      "name": "CVE-2026-96652",
      "by": "Plex Media Server",
-     "score": "2026-10-20"
-    },
-    {
-     "name": "CVE-2026-110936",
-     "by": "Siemens Software Center",
-     "score": "2026-10-20"
-    },
-    {
-     "name": "CVE-2026-106931",
-     "by": "EG Secure Solutions SiteGuard Server Edition",
      "score": "2026-10-20"
     }
    ]
