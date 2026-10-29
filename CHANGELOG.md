@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-10-30
+
+### Added
+- **Privacy** section (`/privacy/`, in the menu) with verdict definitions, and its first investigation, `/privacy/smart-devices/`: are smart TVs, speakers, vacuums and cameras spying? Checks the claims in Low Level's 2026-10-29 video (Samsung "log4j" findings, LG and the "216 million" figure, DJI Romo) against FTC, Texas AG, peer-reviewed and press sources; ACR explained; opt-out results by brand (Northeastern 2026); a timeline since 2017; how to turn ACR off per brand.
+
 ## 2026-10-26
 
 ### Added

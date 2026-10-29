@@ -9,6 +9,8 @@ Built by GitHub Pages with Jekyll and the `minima` theme: there is nothing to bu
 | `_config.yml` | site title, theme, base URL, menu |
 | `index.md`, `research.md`, `about.md` | the pages |
 | `_posts/YYYY-MM-DD-title.md` | blog posts (front matter: `layout: post`, `title`, `date`) |
+| `.devtools.json` | link-checker settings: URLs that answer scripts with an error but were checked by hand |
+| `privacy.md`, `privacy/*.md` | the Privacy section: evidence-checked investigations (smart devices first) |
 | `meta.md`, `meta/*.md` | the metas: tier lists of what's strongest now, field by field |
 | `_data/meta/*.json` | each meta's data (tiers, category lists, source, as-of date) |
 | `_includes/tierlist.html` | the tier-list template every meta page uses (HTML-escapes all data) |
