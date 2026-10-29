@@ -1,10 +1,10 @@
 {
  "title": "Cybersecurity: what attackers exploit",
- "as_of": "2026-10-28",
+ "as_of": "2026-10-29",
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "index_version": "2026.10.27",
- "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (104 entries), relative to the most-exploited vendor; 34 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
+ "index_version": "2026.10.28",
+ "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (106 entries), relative to the most-exploited vendor; 33 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
  "tiers": [
   {
    "tier": "S",
@@ -21,13 +21,13 @@
      "score": "6"
     },
     {
-     "name": "Citrix",
-     "by": "NetScaler",
-     "score": "5"
-    },
-    {
      "name": "Linux",
      "by": "Kernel",
+     "score": "6"
+    },
+    {
+     "name": "Citrix",
+     "by": "NetScaler",
      "score": "5"
     },
     {
@@ -98,6 +98,11 @@
      "score": "2"
     },
     {
+     "name": "Broadcom",
+     "by": "VMware ESX",
+     "score": "2"
+    },
+    {
      "name": "Check Point",
      "by": "Multiple Products",
      "score": "2"
@@ -143,7 +148,7 @@
     {
      "name": "Linux Kernel",
      "by": "",
-     "score": "5"
+     "score": "6"
     },
     {
      "name": "Plex Media Server",
@@ -213,6 +218,16 @@
    "measure": "latest KEV additions",
    "items": [
     {
+     "name": "CVE-2026-46300",
+     "by": "Linux Kernel",
+     "score": "2026-10-28"
+    },
+    {
+     "name": "CVE-2026-41709",
+     "by": "Broadcom VMware ESX",
+     "score": "2026-10-28"
+    },
+    {
      "name": "CVE-2026-48356",
      "by": "Adobe Commerce and Magento",
      "score": "2026-10-27"
@@ -249,16 +264,6 @@
     },
     {
      "name": "CVE-2026-96655",
-     "by": "Plex Media Server",
-     "score": "2026-10-20"
-    },
-    {
-     "name": "CVE-2026-96654",
-     "by": "Plex Media Server",
-     "score": "2026-10-20"
-    },
-    {
-     "name": "CVE-2026-96652",
      "by": "Plex Media Server",
      "score": "2026-10-20"
     }
