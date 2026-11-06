@@ -1,5 +1,13 @@
 # Changelog
 
+## [Unreleased]
+
+### Added
+- `docs/SECURITY.md`: threat model, defenses, RCE paths, review table and accepted risks.
+
+### Security
+- `.gitignore` did not cover `.env`, though `AA_API_KEY` is used locally for testing: Added `.env`
+
 ## 2026-10-30
 
 ### Added

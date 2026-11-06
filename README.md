@@ -86,6 +86,8 @@ How to read, share or extend the updates: [docs/STAYING_CURRENT.md](docs/STAYING
 2. Link to the repo that holds the full research and its sources.
 3. Commit and push; Pages rebuilds in about a minute.
 
+Security: threat model, defenses and known risks are in [docs/SECURITY.md](docs/SECURITY.md).
+
 ## References
 
 - GitHub: [About GitHub Pages and Jekyll](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/about-github-pages-and-jekyll)
