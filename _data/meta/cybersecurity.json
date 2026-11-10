@@ -1,10 +1,10 @@
 {
  "title": "Cybersecurity: what attackers exploit",
- "as_of": "2026-10-29",
+ "as_of": "2026-11-10",
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "index_version": "2026.10.28",
- "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (106 entries), relative to the most-exploited vendor; 33 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
+ "index_version": "2026.11.10",
+ "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (114 entries), relative to the most-exploited vendor; 33 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
  "tiers": [
   {
    "tier": "S",
@@ -18,7 +18,7 @@
     {
      "name": "Cisco",
      "by": "Secure Email Gateway",
-     "score": "6"
+     "score": "7"
     },
     {
      "name": "Linux",
@@ -33,7 +33,7 @@
     {
      "name": "Google",
      "by": "Chromium V8",
-     "score": "4"
+     "score": "5"
     },
     {
      "name": "JFrog",
@@ -57,8 +57,18 @@
      "score": "3"
     },
     {
+     "name": "Apple",
+     "by": "Multiple Products",
+     "score": "3"
+    },
+    {
      "name": "Fortinet",
      "by": "Multiple Products",
+     "score": "3"
+    },
+    {
+     "name": "Ivanti",
+     "by": "Connect Secure",
      "score": "3"
     },
     {
@@ -67,8 +77,8 @@
      "score": "3"
     },
     {
-     "name": "N-able",
-     "by": "N-central",
+     "name": "SonicWall",
+     "by": "SMA1000 Appliances",
      "score": "3"
     }
    ]
@@ -83,18 +93,13 @@
      "score": "2"
     },
     {
-     "name": "Apache",
-     "by": "Struts",
-     "score": "2"
-    },
-    {
-     "name": "Apple",
-     "by": "Multiple Products",
-     "score": "2"
-    },
-    {
      "name": "Arista",
      "by": "VeloCloud Orchestrator",
+     "score": "2"
+    },
+    {
+     "name": "Barracuda Networks",
+     "by": "Barracuda Email Security Gateway (ESG)",
      "score": "2"
     },
     {
@@ -105,6 +110,11 @@
     {
      "name": "Check Point",
      "by": "Multiple Products",
+     "score": "2"
+    },
+    {
+     "name": "GitLab",
+     "by": "Community Edition and Enterprise Edition",
      "score": "2"
     },
     {
@@ -123,13 +133,13 @@
      "score": "2"
     },
     {
-     "name": "SonicWall",
-     "by": "SMA1000 Appliances",
+     "name": "TrueConf",
+     "by": "Server",
      "score": "2"
     },
     {
-     "name": "TrueConf",
-     "by": "Server",
+     "name": "WordPress",
+     "by": "WordPress Core",
      "score": "2"
     },
     {
@@ -166,6 +176,11 @@
      "score": "4"
     },
     {
+     "name": "Ivanti Connect Secure",
+     "by": "",
+     "score": "3"
+    },
+    {
      "name": "Adobe Commerce and Magento",
      "by": "",
      "score": "3"
@@ -181,17 +196,12 @@
      "score": "3"
     },
     {
-     "name": "N-able N-central",
-     "by": "",
-     "score": "3"
-    },
-    {
-     "name": "PHP Group PHP",
+     "name": "Apple Multiple Products",
      "by": "",
      "score": "2"
     },
     {
-     "name": "Arista VeloCloud Orchestrator",
+     "name": "GitLab Community Edition and Enterprise Edition",
      "by": "",
      "score": "2"
     }
@@ -205,11 +215,6 @@
      "name": "Broadcom",
      "by": "",
      "score": "1"
-    },
-    {
-     "name": "JetBrains",
-     "by": "",
-     "score": "1"
     }
    ]
   },
@@ -218,54 +223,54 @@
    "measure": "latest KEV additions",
    "items": [
     {
-     "name": "CVE-2026-46300",
-     "by": "Linux Kernel",
-     "score": "2026-10-28"
+     "name": "CVE-2026-20320",
+     "by": "Cisco BroadWorks",
+     "score": "2026-11-10"
     },
     {
-     "name": "CVE-2026-41709",
-     "by": "Broadcom VMware ESX",
-     "score": "2026-10-28"
+     "name": "CVE-2026-125350",
+     "by": "Google Chromium",
+     "score": "2026-11-10"
     },
     {
-     "name": "CVE-2026-48356",
-     "by": "Adobe Commerce and Magento",
-     "score": "2026-10-27"
+     "name": "CVE-2026-124194",
+     "by": "Microsoft Office",
+     "score": "2026-11-10"
     },
     {
-     "name": "CVE-2026-111497",
-     "by": "Google Brotli",
-     "score": "2026-10-27"
+     "name": "CVE-2026-116606",
+     "by": "Barracuda Networks Barracuda Email Security Gateway (ESG)",
+     "score": "2026-11-10"
     },
     {
-     "name": "CVE-2026-109619",
-     "by": "PHP Group PHP",
-     "score": "2026-10-26"
+     "name": "CVE-2026-111793",
+     "by": "Openwave Messaging Limited Webtop Media Transcoder",
+     "score": "2026-11-10"
     },
     {
-     "name": "CVE-2026-109618",
-     "by": "PHP Group PHP",
-     "score": "2026-10-26"
+     "name": "CVE-2026-111560",
+     "by": "Barracuda Networks Multiple Products",
+     "score": "2026-11-10"
     },
     {
-     "name": "CVE-2026-114625",
-     "by": "Arista VeloCloud Orchestrator",
-     "score": "2026-10-23"
+     "name": "CVE-2026-123218",
+     "by": "IBM Aspera Faspex",
+     "score": "2026-11-09"
     },
     {
-     "name": "CVE-2026-110447",
-     "by": "Collabora Collabora Online – Built-in CODE Server",
-     "score": "2026-10-23"
+     "name": "CVE-2026-123158",
+     "by": "OpenBSD OpenSSH",
+     "score": "2026-11-09"
     },
     {
-     "name": "CVE-2026-96656",
-     "by": "Plex Media Server",
-     "score": "2026-10-20"
+     "name": "CVE-2026-116779",
+     "by": "SignalWire FreeSwitch",
+     "score": "2026-11-09"
     },
     {
-     "name": "CVE-2026-96655",
-     "by": "Plex Media Server",
-     "score": "2026-10-20"
+     "name": "CVE-2026-102895",
+     "by": "GPUStack GPUStack",
+     "score": "2026-11-09"
     }
    ]
   }

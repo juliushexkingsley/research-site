@@ -1,5 +1,53 @@
 [
  {
+  "date": "2026-11-10",
+  "meta": "cybersecurity",
+  "title": "Cybersecurity: what attackers exploit",
+  "data_as_of": "2026-11-10",
+  "changes": [
+   {
+    "kind": "new",
+    "name": "Ivanti",
+    "text": "enters A"
+   },
+   {
+    "kind": "new",
+    "name": "Barracuda Networks",
+    "text": "enters B"
+   },
+   {
+    "kind": "new",
+    "name": "GitLab",
+    "text": "enters B"
+   },
+   {
+    "kind": "new",
+    "name": "WordPress",
+    "text": "enters B"
+   },
+   {
+    "kind": "up",
+    "name": "Apple",
+    "text": "B → A"
+   },
+   {
+    "kind": "up",
+    "name": "SonicWall",
+    "text": "B → A"
+   },
+   {
+    "kind": "out",
+    "name": "N-able",
+    "text": "leaves the list (was A)"
+   },
+   {
+    "kind": "out",
+    "name": "Apache",
+    "text": "leaves the list (was B)"
+   }
+  ]
+ },
+ {
   "date": "2026-10-29",
   "meta": "cybersecurity",
   "title": "Cybersecurity: what attackers exploit",
