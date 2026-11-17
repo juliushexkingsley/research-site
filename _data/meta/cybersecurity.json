@@ -1,20 +1,15 @@
 {
  "title": "Cybersecurity: what attackers exploit",
- "as_of": "2026-11-16",
+ "as_of": "2026-11-17",
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "index_version": "2026.11.13",
- "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (115 entries), relative to the most-exploited vendor; 33 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
+ "index_version": "2026.11.17",
+ "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (112 entries), relative to the most-exploited vendor; 35 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
  "tiers": [
   {
    "tier": "S",
    "range": "4+",
    "items": [
-    {
-     "name": "Microsoft",
-     "by": "Windows",
-     "score": "8"
-    },
     {
      "name": "Cisco",
      "by": "Secure Email Gateway",
@@ -23,6 +18,11 @@
     {
      "name": "Linux",
      "by": "Kernel",
+     "score": "6"
+    },
+    {
+     "name": "Microsoft",
+     "by": "Windows",
      "score": "6"
     },
     {
@@ -54,11 +54,6 @@
     {
      "name": "Adobe",
      "by": "Commerce and Magento",
-     "score": "3"
-    },
-    {
-     "name": "Apple",
-     "by": "Multiple Products",
      "score": "3"
     },
     {
@@ -98,6 +93,11 @@
      "score": "2"
     },
     {
+     "name": "Apple",
+     "by": "Multiple Products",
+     "score": "2"
+    },
+    {
      "name": "Arista",
      "by": "VeloCloud Orchestrator",
      "score": "2"
@@ -105,11 +105,6 @@
     {
      "name": "Barracuda Networks",
      "by": "Barracuda Email Security Gateway (ESG)",
-     "score": "2"
-    },
-    {
-     "name": "Broadcom",
-     "by": "VMware ESX",
      "score": "2"
     },
     {
@@ -210,18 +205,17 @@
   {
    "title": "Used by ransomware",
    "measure": "vendors with KEV entries tied to ransomware campaigns",
-   "items": [
-    {
-     "name": "Broadcom",
-     "by": "",
-     "score": "1"
-    }
-   ]
+   "items": []
   },
   {
    "title": "Newest exploited",
    "measure": "latest KEV additions",
    "items": [
+    {
+     "name": "CVE-2026-115731",
+     "by": "Perforce Puppet Enterprise",
+     "score": "2026-11-17"
+    },
     {
      "name": "CVE-2026-123039",
      "by": "Check Point Multiple Products",
@@ -265,11 +259,6 @@
     {
      "name": "CVE-2026-123218",
      "by": "IBM Aspera Faspex",
-     "score": "2026-11-09"
-    },
-    {
-     "name": "CVE-2026-123158",
-     "by": "OpenBSD OpenSSH",
      "score": "2026-11-09"
     }
    ]
