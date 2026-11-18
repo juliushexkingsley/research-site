@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-11-18",
+  "meta": "cybersecurity",
+  "title": "Cybersecurity: what attackers exploit",
+  "data_as_of": "2026-11-18",
+  "changes": [
+   {
+    "kind": "new",
+    "name": "Apache",
+    "text": "enters B"
+   },
+   {
+    "kind": "new",
+    "name": "BerriAI",
+    "text": "enters B"
+   }
+  ]
+ },
+ {
   "date": "2026-11-17",
   "meta": "cybersecurity",
   "title": "Cybersecurity: what attackers exploit",

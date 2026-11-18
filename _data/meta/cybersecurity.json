@@ -1,10 +1,10 @@
 {
  "title": "Cybersecurity: what attackers exploit",
- "as_of": "2026-11-17",
+ "as_of": "2026-11-18",
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "index_version": "2026.11.17",
- "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (112 entries), relative to the most-exploited vendor; 35 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
+ "index_version": "2026.11.18",
+ "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (115 entries), relative to the most-exploited vendor; 34 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
  "tiers": [
   {
    "tier": "S",
@@ -93,6 +93,11 @@
      "score": "2"
     },
     {
+     "name": "Apache",
+     "by": "Axis",
+     "score": "2"
+    },
+    {
      "name": "Apple",
      "by": "Multiple Products",
      "score": "2"
@@ -105,6 +110,11 @@
     {
      "name": "Barracuda Networks",
      "by": "Barracuda Email Security Gateway (ESG)",
+     "score": "2"
+    },
+    {
+     "name": "BerriAI",
+     "by": "LiteLLM",
      "score": "2"
     },
     {
@@ -196,7 +206,7 @@
      "score": "3"
     },
     {
-     "name": "Apple Multiple Products",
+     "name": "BerriAI LiteLLM",
      "by": "",
      "score": "2"
     }
@@ -211,6 +221,26 @@
    "title": "Newest exploited",
    "measure": "latest KEV additions",
    "items": [
+    {
+     "name": "CVE-2026-90817",
+     "by": "Vanderbilt University Research Electronic Data Capture (REDCap)",
+     "score": "2026-11-18"
+    },
+    {
+     "name": "CVE-2026-90436",
+     "by": "Apache Axis",
+     "score": "2026-11-18"
+    },
+    {
+     "name": "CVE-2026-40217",
+     "by": "BerriAI LiteLLM",
+     "score": "2026-11-18"
+    },
+    {
+     "name": "CVE-2024-10441",
+     "by": "Synology DiskStation Manager (DSM)",
+     "score": "2026-11-18"
+    },
     {
      "name": "CVE-2026-115731",
      "by": "Perforce Puppet Enterprise",
@@ -240,26 +270,6 @@
      "name": "CVE-2026-124194",
      "by": "Microsoft Office",
      "score": "2026-11-10"
-    },
-    {
-     "name": "CVE-2026-116606",
-     "by": "Barracuda Networks Barracuda Email Security Gateway (ESG)",
-     "score": "2026-11-10"
-    },
-    {
-     "name": "CVE-2026-111793",
-     "by": "Openwave Messaging Limited Webtop Media Transcoder",
-     "score": "2026-11-10"
-    },
-    {
-     "name": "CVE-2026-111560",
-     "by": "Barracuda Networks Multiple Products",
-     "score": "2026-11-10"
-    },
-    {
-     "name": "CVE-2026-123218",
-     "by": "IBM Aspera Faspex",
-     "score": "2026-11-09"
     }
    ]
   }
