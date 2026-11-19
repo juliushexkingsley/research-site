@@ -1,10 +1,10 @@
 {
  "title": "Cybersecurity: what attackers exploit",
- "as_of": "2026-11-18",
+ "as_of": "2026-11-19",
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
  "index_version": "2026.11.18",
- "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (115 entries), relative to the most-exploited vendor; 34 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
+ "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (113 entries), relative to the most-exploited vendor; 34 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
  "tiers": [
   {
    "tier": "S",
@@ -135,11 +135,6 @@
     {
      "name": "Red Hat",
      "by": "Automatic Bug Reporting Tool",
-     "score": "2"
-    },
-    {
-     "name": "TrueConf",
-     "by": "Server",
      "score": "2"
     },
     {

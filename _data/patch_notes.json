@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-11-19",
+  "meta": "cybersecurity",
+  "title": "Cybersecurity: what attackers exploit",
+  "data_as_of": "2026-11-19",
+  "changes": [
+   {
+    "kind": "out",
+    "name": "TrueConf",
+    "text": "leaves the list (was B)"
+   }
+  ]
+ },
+ {
   "date": "2026-11-18",
   "meta": "cybersecurity",
   "title": "Cybersecurity: what attackers exploit",
