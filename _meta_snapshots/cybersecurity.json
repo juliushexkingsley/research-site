@@ -1,10 +1,10 @@
 {
  "title": "Cybersecurity: what attackers exploit",
- "as_of": "2026-11-19",
+ "as_of": "2026-11-20",
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "index_version": "2026.11.18",
- "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (113 entries), relative to the most-exploited vendor; 34 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
+ "index_version": "2026.11.20",
+ "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (116 entries), relative to the most-exploited vendor; 33 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
  "tiers": [
   {
    "tier": "S",
@@ -13,7 +13,7 @@
     {
      "name": "Cisco",
      "by": "Secure Email Gateway",
-     "score": "7"
+     "score": "8"
     },
     {
      "name": "Linux",
@@ -57,6 +57,11 @@
      "score": "3"
     },
     {
+     "name": "Apache",
+     "by": "Roller",
+     "score": "3"
+    },
+    {
      "name": "Check Point",
      "by": "Multiple Products",
      "score": "3"
@@ -93,11 +98,6 @@
      "score": "2"
     },
     {
-     "name": "Apache",
-     "by": "Axis",
-     "score": "2"
-    },
-    {
      "name": "Apple",
      "by": "Multiple Products",
      "score": "2"
@@ -115,6 +115,11 @@
     {
      "name": "BerriAI",
      "by": "LiteLLM",
+     "score": "2"
+    },
+    {
+     "name": "Broadcom",
+     "by": "VMware vCenter",
      "score": "2"
     },
     {
@@ -217,6 +222,26 @@
    "measure": "latest KEV additions",
    "items": [
     {
+     "name": "CVE-2026-76466",
+     "by": "Cisco Expressway Series",
+     "score": "2026-11-20"
+    },
+    {
+     "name": "CVE-2026-129448",
+     "by": "Apache Roller",
+     "score": "2026-11-20"
+    },
+    {
+     "name": "CVE-2026-123890",
+     "by": "Broadcom VMware vCenter",
+     "score": "2026-11-20"
+    },
+    {
+     "name": "CVE-2025-42884",
+     "by": "SAP NetWeaver",
+     "score": "2026-11-20"
+    },
+    {
      "name": "CVE-2026-90817",
      "by": "Vanderbilt University Research Electronic Data Capture (REDCap)",
      "score": "2026-11-18"
@@ -245,26 +270,6 @@
      "name": "CVE-2026-123039",
      "by": "Check Point Multiple Products",
      "score": "2026-11-13"
-    },
-    {
-     "name": "CVE-2026-114713",
-     "by": "UnrealIRCd UnrealIRCd",
-     "score": "2026-11-13"
-    },
-    {
-     "name": "CVE-2026-20320",
-     "by": "Cisco BroadWorks",
-     "score": "2026-11-10"
-    },
-    {
-     "name": "CVE-2026-125350",
-     "by": "Google Chromium",
-     "score": "2026-11-10"
-    },
-    {
-     "name": "CVE-2026-124194",
-     "by": "Microsoft Office",
-     "score": "2026-11-10"
     }
    ]
   }
