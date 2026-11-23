@@ -1,10 +1,10 @@
 {
  "title": "Cybersecurity: what attackers exploit",
- "as_of": "2026-11-22",
+ "as_of": "2026-11-23",
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "index_version": "2026.11.20",
- "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (116 entries), relative to the most-exploited vendor; 33 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
+ "index_version": "2026.11.23",
+ "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (117 entries), relative to the most-exploited vendor; 32 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
  "tiers": [
   {
    "tier": "S",
@@ -128,6 +128,11 @@
      "score": "2"
     },
     {
+     "name": "N-able",
+     "by": "MailAssure",
+     "score": "2"
+    },
+    {
      "name": "PHP Group",
      "by": "PHP",
      "score": "2"
@@ -215,12 +220,28 @@
   {
    "title": "Used by ransomware",
    "measure": "vendors with KEV entries tied to ransomware campaigns",
-   "items": []
+   "items": [
+    {
+     "name": "Synology",
+     "by": "",
+     "score": "1"
+    }
+   ]
   },
   {
    "title": "Newest exploited",
    "measure": "latest KEV additions",
    "items": [
+    {
+     "name": "CVE-2026-134624",
+     "by": "N-able MailAssure",
+     "score": "2026-11-23"
+    },
+    {
+     "name": "CVE-2026-133968",
+     "by": "Project MONAI MONAI Label",
+     "score": "2026-11-23"
+    },
     {
      "name": "CVE-2026-76466",
      "by": "Cisco Expressway Series",
@@ -260,16 +281,6 @@
      "name": "CVE-2024-10441",
      "by": "Synology DiskStation Manager (DSM)",
      "score": "2026-11-18"
-    },
-    {
-     "name": "CVE-2026-115731",
-     "by": "Perforce Puppet Enterprise",
-     "score": "2026-11-17"
-    },
-    {
-     "name": "CVE-2026-123039",
-     "by": "Check Point Multiple Products",
-     "score": "2026-11-13"
     }
    ]
   }
