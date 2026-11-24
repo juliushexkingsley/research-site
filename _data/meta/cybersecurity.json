@@ -1,10 +1,10 @@
 {
  "title": "Cybersecurity: what attackers exploit",
- "as_of": "2026-11-23",
+ "as_of": "2026-11-24",
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "index_version": "2026.11.23",
- "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (117 entries), relative to the most-exploited vendor; 32 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
+ "index_version": "2026.11.24",
+ "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (119 entries), relative to the most-exploited vendor; 34 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
  "tiers": [
   {
    "tier": "S",
@@ -233,6 +233,21 @@
    "measure": "latest KEV additions",
    "items": [
     {
+     "name": "CVE-2026-132224",
+     "by": "Optimizely Web Experimentation",
+     "score": "2026-11-24"
+    },
+    {
+     "name": "CVE-2026-132165",
+     "by": "Drupal Core",
+     "score": "2026-11-24"
+    },
+    {
+     "name": "CVE-2026-131914",
+     "by": "Idunno AntiCsrf",
+     "score": "2026-11-24"
+    },
+    {
      "name": "CVE-2026-134624",
      "by": "N-able MailAssure",
      "score": "2026-11-23"
@@ -265,21 +280,6 @@
     {
      "name": "CVE-2026-90817",
      "by": "Vanderbilt University Research Electronic Data Capture (REDCap)",
-     "score": "2026-11-18"
-    },
-    {
-     "name": "CVE-2026-90436",
-     "by": "Apache Axis",
-     "score": "2026-11-18"
-    },
-    {
-     "name": "CVE-2026-40217",
-     "by": "BerriAI LiteLLM",
-     "score": "2026-11-18"
-    },
-    {
-     "name": "CVE-2024-10441",
-     "by": "Synology DiskStation Manager (DSM)",
      "score": "2026-11-18"
     }
    ]
