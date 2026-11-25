@@ -1,5 +1,28 @@
 [
  {
+  "date": "2026-11-25",
+  "meta": "cybersecurity",
+  "title": "Cybersecurity: what attackers exploit",
+  "data_as_of": "2026-11-25",
+  "changes": [
+   {
+    "kind": "new",
+    "name": "Mitel",
+    "text": "enters S"
+   },
+   {
+    "kind": "new",
+    "name": "Danfoss",
+    "text": "enters A"
+   },
+   {
+    "kind": "out",
+    "name": "Red Hat",
+    "text": "leaves the list (was B)"
+   }
+  ]
+ },
+ {
   "date": "2026-11-23",
   "meta": "cybersecurity",
   "title": "Cybersecurity: what attackers exploit",

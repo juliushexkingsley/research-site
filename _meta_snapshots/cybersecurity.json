@@ -1,10 +1,10 @@
 {
  "title": "Cybersecurity: what attackers exploit",
- "as_of": "2026-11-24",
+ "as_of": "2026-11-25",
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "index_version": "2026.11.24",
- "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (119 entries), relative to the most-exploited vendor; 34 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
+ "index_version": "2026.11.25",
+ "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (123 entries), relative to the most-exploited vendor; 35 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
  "tiers": [
   {
    "tier": "S",
@@ -16,24 +16,29 @@
      "score": "8"
     },
     {
+     "name": "Google",
+     "by": "Chromium V8",
+     "score": "5"
+    },
+    {
      "name": "Linux",
      "by": "Kernel",
-     "score": "6"
+     "score": "5"
     },
     {
      "name": "Microsoft",
      "by": "Windows",
-     "score": "6"
+     "score": "5"
+    },
+    {
+     "name": "Mitel",
+     "by": "MiCollab",
+     "score": "5"
     },
     {
      "name": "Citrix",
      "by": "NetScaler",
-     "score": "5"
-    },
-    {
-     "name": "Google",
-     "by": "Chromium V8",
-     "score": "5"
+     "score": "4"
     },
     {
      "name": "JFrog",
@@ -64,6 +69,11 @@
     {
      "name": "Check Point",
      "by": "Multiple Products",
+     "score": "3"
+    },
+    {
+     "name": "Danfoss",
+     "by": "AK-SM 800A Series",
      "score": "3"
     },
     {
@@ -143,11 +153,6 @@
      "score": "2"
     },
     {
-     "name": "Red Hat",
-     "by": "Automatic Bug Reporting Tool",
-     "score": "2"
-    },
-    {
      "name": "WordPress",
      "by": "WordPress Core",
      "score": "2"
@@ -166,9 +171,14 @@
    "measure": "KEV additions, last 90 days",
    "items": [
     {
+     "name": "Mitel MiCollab",
+     "by": "",
+     "score": "5"
+    },
+    {
      "name": "Linux Kernel",
      "by": "",
-     "score": "6"
+     "score": "5"
     },
     {
      "name": "Plex Media Server",
@@ -184,6 +194,11 @@
      "name": "JFrog Artifactory",
      "by": "",
      "score": "4"
+    },
+    {
+     "name": "Danfoss AK-SM 800A Series",
+     "by": "",
+     "score": "3"
     },
     {
      "name": "Check Point Multiple Products",
@@ -204,16 +219,6 @@
      "name": "Microsoft Windows",
      "by": "",
      "score": "3"
-    },
-    {
-     "name": "MikroTik RouterOS",
-     "by": "",
-     "score": "3"
-    },
-    {
-     "name": "BerriAI LiteLLM",
-     "by": "",
-     "score": "2"
     }
    ]
   },
@@ -233,54 +238,54 @@
    "measure": "latest KEV additions",
    "items": [
     {
-     "name": "CVE-2026-132224",
-     "by": "Optimizely Web Experimentation",
-     "score": "2026-11-24"
+     "name": "CVE-2026-133469",
+     "by": "Vates Xen Orchestra",
+     "score": "2026-11-25"
     },
     {
-     "name": "CVE-2026-132165",
-     "by": "Drupal Core",
-     "score": "2026-11-24"
+     "name": "CVE-2026-133324",
+     "by": "Mitel MiCollab",
+     "score": "2026-11-25"
     },
     {
-     "name": "CVE-2026-131914",
-     "by": "Idunno AntiCsrf",
-     "score": "2026-11-24"
+     "name": "CVE-2026-133323",
+     "by": "Mitel MiCollab",
+     "score": "2026-11-25"
     },
     {
-     "name": "CVE-2026-134624",
-     "by": "N-able MailAssure",
-     "score": "2026-11-23"
+     "name": "CVE-2026-133311",
+     "by": "Mitel MiCollab",
+     "score": "2026-11-25"
     },
     {
-     "name": "CVE-2026-133968",
-     "by": "Project MONAI MONAI Label",
-     "score": "2026-11-23"
+     "name": "CVE-2026-133303",
+     "by": "Mitel MiCollab",
+     "score": "2026-11-25"
     },
     {
-     "name": "CVE-2026-76466",
-     "by": "Cisco Expressway Series",
-     "score": "2026-11-20"
+     "name": "CVE-2026-133275",
+     "by": "Mitel MiCollab",
+     "score": "2026-11-25"
     },
     {
-     "name": "CVE-2026-129448",
-     "by": "Apache Roller",
-     "score": "2026-11-20"
+     "name": "CVE-2026-103406",
+     "by": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router",
+     "score": "2026-11-25"
     },
     {
-     "name": "CVE-2026-123890",
-     "by": "Broadcom VMware vCenter",
-     "score": "2026-11-20"
+     "name": "CVE-2025-41450",
+     "by": "Danfoss AK-SM 800A Series",
+     "score": "2026-11-25"
     },
     {
-     "name": "CVE-2025-42884",
-     "by": "SAP NetWeaver",
-     "score": "2026-11-20"
+     "name": "CVE-2023-25915",
+     "by": "Danfoss AK-SM 800A Series",
+     "score": "2026-11-25"
     },
     {
-     "name": "CVE-2026-90817",
-     "by": "Vanderbilt University Research Electronic Data Capture (REDCap)",
-     "score": "2026-11-18"
+     "name": "CVE-2023-25914",
+     "by": "Danfoss AK-SM 800A Series",
+     "score": "2026-11-25"
     }
    ]
   }
