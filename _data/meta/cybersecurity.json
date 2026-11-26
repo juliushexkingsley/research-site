@@ -1,10 +1,10 @@
 {
  "title": "Cybersecurity: what attackers exploit",
- "as_of": "2026-11-25",
+ "as_of": "2026-11-26",
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
  "index_version": "2026.11.25",
- "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (123 entries), relative to the most-exploited vendor; 35 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
+ "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (120 entries), relative to the most-exploited vendor; 34 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
  "tiers": [
   {
    "tier": "S",
@@ -18,11 +18,6 @@
     {
      "name": "Google",
      "by": "Chromium V8",
-     "score": "5"
-    },
-    {
-     "name": "Linux",
-     "by": "Kernel",
      "score": "5"
     },
     {
@@ -41,8 +36,8 @@
      "score": "4"
     },
     {
-     "name": "JFrog",
-     "by": "Artifactory",
+     "name": "Linux",
+     "by": "Kernel",
      "score": "4"
     },
     {
@@ -84,6 +79,11 @@
     {
      "name": "Ivanti",
      "by": "Connect Secure",
+     "score": "3"
+    },
+    {
+     "name": "JFrog",
+     "by": "Artifactory",
      "score": "3"
     },
     {
@@ -178,7 +178,7 @@
     {
      "name": "Linux Kernel",
      "by": "",
-     "score": "5"
+     "score": "4"
     },
     {
      "name": "Plex Media Server",
@@ -187,11 +187,6 @@
     },
     {
      "name": "Citrix NetScaler",
-     "by": "",
-     "score": "4"
-    },
-    {
-     "name": "JFrog Artifactory",
      "by": "",
      "score": "4"
     },
@@ -217,6 +212,11 @@
     },
     {
      "name": "Microsoft Windows",
+     "by": "",
+     "score": "3"
+    },
+    {
+     "name": "MikroTik RouterOS",
      "by": "",
      "score": "3"
     }
