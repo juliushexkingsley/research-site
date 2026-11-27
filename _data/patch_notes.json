@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-11-27",
+  "meta": "cybersecurity",
+  "title": "Cybersecurity: what attackers exploit",
+  "data_as_of": "2026-11-27",
+  "changes": [
+   {
+    "kind": "new",
+    "name": "Drupal",
+    "text": "enters B"
+   },
+   {
+    "kind": "new",
+    "name": "OSGeo",
+    "text": "enters B"
+   }
+  ]
+ },
+ {
   "date": "2026-11-26",
   "meta": "cybersecurity",
   "title": "Cybersecurity: what attackers exploit",

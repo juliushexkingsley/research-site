@@ -1,10 +1,10 @@
 {
  "title": "Cybersecurity: what attackers exploit",
- "as_of": "2026-11-26",
+ "as_of": "2026-11-27",
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "index_version": "2026.11.25",
- "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (120 entries), relative to the most-exploited vendor; 34 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
+ "index_version": "2026.11.27",
+ "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (123 entries), relative to the most-exploited vendor; 33 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
  "tiers": [
   {
    "tier": "S",
@@ -133,6 +133,11 @@
      "score": "2"
     },
     {
+     "name": "Drupal",
+     "by": "Core",
+     "score": "2"
+    },
+    {
      "name": "GitLab",
      "by": "Community Edition and Enterprise Edition",
      "score": "2"
@@ -140,6 +145,11 @@
     {
      "name": "N-able",
      "by": "MailAssure",
+     "score": "2"
+    },
+    {
+     "name": "OSGeo",
+     "by": "GeoServer",
      "score": "2"
     },
     {
@@ -238,6 +248,21 @@
    "measure": "latest KEV additions",
    "items": [
     {
+     "name": "CVE-2026-136716",
+     "by": "Drupal Core",
+     "score": "2026-11-27"
+    },
+    {
+     "name": "CVE-2026-129243",
+     "by": "OSGeo GeoServer",
+     "score": "2026-11-27"
+    },
+    {
+     "name": "CVE-2026-120705",
+     "by": "OSGeo GeoServer",
+     "score": "2026-11-27"
+    },
+    {
      "name": "CVE-2026-133469",
      "by": "Vates Xen Orchestra",
      "score": "2026-11-25"
@@ -270,21 +295,6 @@
     {
      "name": "CVE-2026-103406",
      "by": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router",
-     "score": "2026-11-25"
-    },
-    {
-     "name": "CVE-2025-41450",
-     "by": "Danfoss AK-SM 800A Series",
-     "score": "2026-11-25"
-    },
-    {
-     "name": "CVE-2023-25915",
-     "by": "Danfoss AK-SM 800A Series",
-     "score": "2026-11-25"
-    },
-    {
-     "name": "CVE-2023-25914",
-     "by": "Danfoss AK-SM 800A Series",
      "score": "2026-11-25"
     }
    ]
