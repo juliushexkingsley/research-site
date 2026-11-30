@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-11-30",
+  "meta": "cybersecurity",
+  "title": "Cybersecurity: what attackers exploit",
+  "data_as_of": "2026-11-30",
+  "changes": [
+   {
+    "kind": "out",
+    "name": "PaperCut",
+    "text": "leaves the list (was B)"
+   }
+  ]
+ },
+ {
   "date": "2026-11-27",
   "meta": "cybersecurity",
   "title": "Cybersecurity: what attackers exploit",
