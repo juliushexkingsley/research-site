@@ -1,10 +1,10 @@
 {
  "title": "Cybersecurity: what attackers exploit",
- "as_of": "2026-11-30",
+ "as_of": "2026-12-02",
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
  "index_version": "2026.11.30",
- "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (123 entries), relative to the most-exploited vendor; 35 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
+ "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (116 entries), relative to the most-exploited vendor; 34 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
  "tiers": [
   {
    "tier": "S",
@@ -82,18 +82,8 @@
      "score": "3"
     },
     {
-     "name": "JFrog",
-     "by": "Artifactory",
-     "score": "3"
-    },
-    {
      "name": "MikroTik",
      "by": "RouterOS",
-     "score": "3"
-    },
-    {
-     "name": "SonicWall",
-     "by": "SMA1000 Appliances",
      "score": "3"
     }
    ]
@@ -123,11 +113,6 @@
      "score": "2"
     },
     {
-     "name": "BerriAI",
-     "by": "LiteLLM",
-     "score": "2"
-    },
-    {
      "name": "Broadcom",
      "by": "VMware vCenter",
      "score": "2"
@@ -140,6 +125,11 @@
     {
      "name": "GitLab",
      "by": "Community Edition and Enterprise Edition",
+     "score": "2"
+    },
+    {
+     "name": "JFrog",
+     "by": "Artifactory",
      "score": "2"
     },
     {

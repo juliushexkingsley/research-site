@@ -1,5 +1,28 @@
 [
  {
+  "date": "2026-12-02",
+  "meta": "cybersecurity",
+  "title": "Cybersecurity: what attackers exploit",
+  "data_as_of": "2026-12-02",
+  "changes": [
+   {
+    "kind": "down",
+    "name": "JFrog",
+    "text": "A → B"
+   },
+   {
+    "kind": "out",
+    "name": "SonicWall",
+    "text": "leaves the list (was A)"
+   },
+   {
+    "kind": "out",
+    "name": "BerriAI",
+    "text": "leaves the list (was B)"
+   }
+  ]
+ },
+ {
   "date": "2026-11-30",
   "meta": "cybersecurity",
   "title": "Cybersecurity: what attackers exploit",
