@@ -1,10 +1,10 @@
 {
  "title": "Cybersecurity: what attackers exploit",
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "index_version": "2026.11.30",
- "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (116 entries), relative to the most-exploited vendor; 34 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
+ "index_version": "2026.12.03",
+ "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (116 entries), relative to the most-exploited vendor; 33 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
  "tiers": [
   {
    "tier": "S",
@@ -14,11 +14,6 @@
      "name": "Cisco",
      "by": "Secure Email Gateway",
      "score": "8"
-    },
-    {
-     "name": "Google",
-     "by": "Chromium V8",
-     "score": "5"
     },
     {
      "name": "Microsoft",
@@ -33,6 +28,11 @@
     {
      "name": "Citrix",
      "by": "NetScaler",
+     "score": "4"
+    },
+    {
+     "name": "Google",
+     "by": "Chromium",
      "score": "4"
     },
     {
@@ -92,6 +92,11 @@
    "tier": "B",
    "range": "2",
    "items": [
+    {
+     "name": "Acronis",
+     "by": "Acronis Backup",
+     "score": "2"
+    },
     {
      "name": "Ahsay",
      "by": "AhsayCBS",
@@ -233,6 +238,11 @@
    "measure": "latest KEV additions",
    "items": [
     {
+     "name": "CVE-2026-87887",
+     "by": "Acronis Acronis Backup",
+     "score": "2026-12-03"
+    },
+    {
      "name": "CVE-2026-61500",
      "by": "Rejetto HTTP File Server (HFS)",
      "score": "2026-11-30"
@@ -274,11 +284,6 @@
     },
     {
      "name": "CVE-2026-133311",
-     "by": "Mitel MiCollab",
-     "score": "2026-11-25"
-    },
-    {
-     "name": "CVE-2026-133303",
      "by": "Mitel MiCollab",
      "score": "2026-11-25"
     }

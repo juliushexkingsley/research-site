@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-12-04",
+  "meta": "cybersecurity",
+  "title": "Cybersecurity: what attackers exploit",
+  "data_as_of": "2026-12-04",
+  "changes": [
+   {
+    "kind": "new",
+    "name": "Acronis",
+    "text": "enters B"
+   }
+  ]
+ },
+ {
   "date": "2026-12-02",
   "meta": "cybersecurity",
   "title": "Cybersecurity: what attackers exploit",
