@@ -3,8 +3,8 @@
  "as_of": "2026-12-04",
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "index_version": "2026.12.03",
- "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (116 entries), relative to the most-exploited vendor; 33 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
+ "index_version": "2026.12.04",
+ "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (119 entries), relative to the most-exploited vendor; 33 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
  "tiers": [
   {
    "tier": "S",
@@ -18,7 +18,7 @@
     {
      "name": "Microsoft",
      "by": "Windows",
-     "score": "5"
+     "score": "6"
     },
     {
      "name": "Mitel",
@@ -153,6 +153,11 @@
      "score": "2"
     },
     {
+     "name": "Ping Identity",
+     "by": "PingIDM",
+     "score": "2"
+    },
+    {
      "name": "WordPress",
      "by": "WordPress Core",
      "score": "2"
@@ -238,6 +243,21 @@
    "measure": "latest KEV additions",
    "items": [
     {
+     "name": "CVE-2026-80326",
+     "by": "Ping Identity PingIDM",
+     "score": "2026-12-04"
+    },
+    {
+     "name": "CVE-2026-80325",
+     "by": "Ping Identity PingIDM",
+     "score": "2026-12-04"
+    },
+    {
+     "name": "CVE-2026-139934",
+     "by": "Microsoft Azure API Management (APIM)",
+     "score": "2026-12-04"
+    },
+    {
      "name": "CVE-2026-87887",
      "by": "Acronis Acronis Backup",
      "score": "2026-12-03"
@@ -270,21 +290,6 @@
     {
      "name": "CVE-2026-133469",
      "by": "Vates Xen Orchestra",
-     "score": "2026-11-25"
-    },
-    {
-     "name": "CVE-2026-133324",
-     "by": "Mitel MiCollab",
-     "score": "2026-11-25"
-    },
-    {
-     "name": "CVE-2026-133323",
-     "by": "Mitel MiCollab",
-     "score": "2026-11-25"
-    },
-    {
-     "name": "CVE-2026-133311",
-     "by": "Mitel MiCollab",
      "score": "2026-11-25"
     }
    ]
