@@ -1,10 +1,10 @@
 {
  "title": "Cybersecurity: what attackers exploit",
- "as_of": "2026-12-06",
+ "as_of": "2026-12-07",
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "index_version": "2026.12.04",
- "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (119 entries), relative to the most-exploited vendor; 33 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
+ "index_version": "2026.12.07",
+ "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (120 entries), relative to the most-exploited vendor; 33 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
  "tiers": [
   {
    "tier": "S",
@@ -18,7 +18,7 @@
     {
      "name": "Microsoft",
      "by": "Windows",
-     "score": "6"
+     "score": "7"
     },
     {
      "name": "Mitel",
@@ -243,6 +243,11 @@
    "measure": "latest KEV additions",
    "items": [
     {
+     "name": "CVE-2026-145693",
+     "by": "Microsoft Exchange Server",
+     "score": "2026-12-07"
+    },
+    {
      "name": "CVE-2026-80326",
      "by": "Ping Identity PingIDM",
      "score": "2026-12-04"
@@ -286,11 +291,6 @@
      "name": "CVE-2026-120705",
      "by": "OSGeo GeoServer",
      "score": "2026-11-27"
-    },
-    {
-     "name": "CVE-2026-133469",
-     "by": "Vates Xen Orchestra",
-     "score": "2026-11-25"
     }
    ]
   }
