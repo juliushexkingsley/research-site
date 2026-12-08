@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-08",
+  "meta": "cybersecurity",
+  "title": "Cybersecurity: what attackers exploit",
+  "data_as_of": "2026-12-08",
+  "changes": [
+   {
+    "kind": "down",
+    "name": "Adobe",
+    "text": "A → B"
+   },
+   {
+    "kind": "out",
+    "name": "N-able",
+    "text": "leaves the list (was B)"
+   }
+  ]
+ },
+ {
   "date": "2026-12-04",
   "meta": "cybersecurity",
   "title": "Cybersecurity: what attackers exploit",

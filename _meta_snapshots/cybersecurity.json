@@ -1,10 +1,10 @@
 {
  "title": "Cybersecurity: what attackers exploit",
- "as_of": "2026-12-07",
+ "as_of": "2026-12-08",
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "index_version": "2026.12.07",
- "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (120 entries), relative to the most-exploited vendor; 33 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
+ "index_version": "2026.12.08",
+ "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (116 entries), relative to the most-exploited vendor; 34 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
  "tiers": [
   {
    "tier": "S",
@@ -17,8 +17,8 @@
     },
     {
      "name": "Microsoft",
-     "by": "Windows",
-     "score": "7"
+     "by": "Exchange Server",
+     "score": "5"
     },
     {
      "name": "Mitel",
@@ -51,11 +51,6 @@
    "tier": "A",
    "range": "3",
    "items": [
-    {
-     "name": "Adobe",
-     "by": "Commerce and Magento",
-     "score": "3"
-    },
     {
      "name": "Apache",
      "by": "Roller",
@@ -98,6 +93,11 @@
      "score": "2"
     },
     {
+     "name": "Adobe",
+     "by": "Commerce and Magento",
+     "score": "2"
+    },
+    {
      "name": "Ahsay",
      "by": "AhsayCBS",
      "score": "2"
@@ -135,11 +135,6 @@
     {
      "name": "JFrog",
      "by": "Artifactory",
-     "score": "2"
-    },
-    {
-     "name": "N-able",
-     "by": "MailAssure",
      "score": "2"
     },
     {
@@ -211,19 +206,19 @@
      "score": "3"
     },
     {
-     "name": "Adobe Commerce and Magento",
-     "by": "",
-     "score": "3"
-    },
-    {
-     "name": "Microsoft Windows",
-     "by": "",
-     "score": "3"
-    },
-    {
      "name": "MikroTik RouterOS",
      "by": "",
      "score": "3"
+    },
+    {
+     "name": "Ping Identity PingIDM",
+     "by": "",
+     "score": "2"
+    },
+    {
+     "name": "Drupal Core",
+     "by": "",
+     "score": "2"
     }
    ]
   },
