@@ -1,10 +1,10 @@
 {
  "title": "Cybersecurity: what attackers exploit",
- "as_of": "2026-12-08",
+ "as_of": "2026-12-09",
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "index_version": "2026.12.08",
- "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (116 entries), relative to the most-exploited vendor; 34 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
+ "index_version": "2026.12.09",
+ "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (118 entries), relative to the most-exploited vendor; 34 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
  "tiers": [
   {
    "tier": "S",
@@ -17,28 +17,18 @@
     },
     {
      "name": "Microsoft",
-     "by": "Exchange Server",
+     "by": ".NET Framework",
+     "score": "6"
+    },
+    {
+     "name": "Linux",
+     "by": "Kernel",
      "score": "5"
     },
     {
      "name": "Mitel",
      "by": "MiCollab",
      "score": "5"
-    },
-    {
-     "name": "Citrix",
-     "by": "NetScaler",
-     "score": "4"
-    },
-    {
-     "name": "Google",
-     "by": "Chromium",
-     "score": "4"
-    },
-    {
-     "name": "Linux",
-     "by": "Kernel",
-     "score": "4"
     },
     {
      "name": "Plex",
@@ -62,13 +52,23 @@
      "score": "3"
     },
     {
+     "name": "Citrix",
+     "by": "NetScaler",
+     "score": "3"
+    },
+    {
      "name": "Danfoss",
      "by": "AK-SM 800A Series",
      "score": "3"
     },
     {
-     "name": "Fortinet",
-     "by": "Multiple Products",
+     "name": "F5",
+     "by": "BIG-IP APM",
+     "score": "3"
+    },
+    {
+     "name": "Google",
+     "by": "Chromium",
      "score": "3"
     },
     {
@@ -128,6 +128,11 @@
      "score": "2"
     },
     {
+     "name": "Fortinet",
+     "by": "Multiple Products",
+     "score": "2"
+    },
+    {
      "name": "GitLab",
      "by": "Community Edition and Enterprise Edition",
      "score": "2"
@@ -171,14 +176,14 @@
    "measure": "KEV additions, last 90 days",
    "items": [
     {
-     "name": "Mitel MiCollab",
+     "name": "Linux Kernel",
      "by": "",
      "score": "5"
     },
     {
-     "name": "Linux Kernel",
+     "name": "Mitel MiCollab",
      "by": "",
-     "score": "4"
+     "score": "5"
     },
     {
      "name": "Plex Media Server",
@@ -186,9 +191,9 @@
      "score": "4"
     },
     {
-     "name": "Citrix NetScaler",
+     "name": "Cisco Secure Email Gateway",
      "by": "",
-     "score": "4"
+     "score": "3"
     },
     {
      "name": "Danfoss AK-SM 800A Series",
@@ -206,17 +211,17 @@
      "score": "3"
     },
     {
+     "name": "Citrix NetScaler",
+     "by": "",
+     "score": "3"
+    },
+    {
      "name": "MikroTik RouterOS",
      "by": "",
      "score": "3"
     },
     {
-     "name": "Ping Identity PingIDM",
-     "by": "",
-     "score": "2"
-    },
-    {
-     "name": "Drupal Core",
+     "name": "F5 BIG-IP APM",
      "by": "",
      "score": "2"
     }
@@ -238,6 +243,36 @@
    "measure": "latest KEV additions",
    "items": [
     {
+     "name": "CVE-2026-52910",
+     "by": "Linux Kernel",
+     "score": "2026-12-09"
+    },
+    {
+     "name": "CVE-2026-23871",
+     "by": "Meta Platforms WhatsApp",
+     "score": "2026-12-09"
+    },
+    {
+     "name": "CVE-2026-145717",
+     "by": "F5 BIG-IP APM",
+     "score": "2026-12-09"
+    },
+    {
+     "name": "CVE-2026-144435",
+     "by": "F5 AI Guardrails and Red Team",
+     "score": "2026-12-09"
+    },
+    {
+     "name": "CVE-2026-142748",
+     "by": "Microsoft .NET Framework",
+     "score": "2026-12-09"
+    },
+    {
+     "name": "CVE-2026-131530",
+     "by": "Cisco Secure Email Gateway",
+     "score": "2026-12-09"
+    },
+    {
      "name": "CVE-2026-145693",
      "by": "Microsoft Exchange Server",
      "score": "2026-12-07"
@@ -256,36 +291,6 @@
      "name": "CVE-2026-139934",
      "by": "Microsoft Azure API Management (APIM)",
      "score": "2026-12-04"
-    },
-    {
-     "name": "CVE-2026-87887",
-     "by": "Acronis Acronis Backup",
-     "score": "2026-12-03"
-    },
-    {
-     "name": "CVE-2026-61500",
-     "by": "Rejetto HTTP File Server (HFS)",
-     "score": "2026-11-30"
-    },
-    {
-     "name": "CVE-2026-125160",
-     "by": "TYPO3 TYPO3 CMS",
-     "score": "2026-11-30"
-    },
-    {
-     "name": "CVE-2026-136716",
-     "by": "Drupal Core",
-     "score": "2026-11-27"
-    },
-    {
-     "name": "CVE-2026-129243",
-     "by": "OSGeo GeoServer",
-     "score": "2026-11-27"
-    },
-    {
-     "name": "CVE-2026-120705",
-     "by": "OSGeo GeoServer",
-     "score": "2026-11-27"
     }
    ]
   }

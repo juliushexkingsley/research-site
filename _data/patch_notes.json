@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-09",
+  "meta": "cybersecurity",
+  "title": "Cybersecurity: what attackers exploit",
+  "data_as_of": "2026-12-09",
+  "changes": [
+   {
+    "kind": "new",
+    "name": "F5",
+    "text": "enters A"
+   },
+   {
+    "kind": "down",
+    "name": "Citrix",
+    "text": "S → A"
+   },
+   {
+    "kind": "down",
+    "name": "Google",
+    "text": "S → A"
+   },
+   {
+    "kind": "down",
+    "name": "Fortinet",
+    "text": "A → B"
+   }
+  ]
+ },
+ {
   "date": "2026-12-08",
   "meta": "cybersecurity",
   "title": "Cybersecurity: what attackers exploit",
