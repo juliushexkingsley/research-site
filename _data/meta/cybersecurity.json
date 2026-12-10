@@ -1,44 +1,34 @@
 {
  "title": "Cybersecurity: what attackers exploit",
- "as_of": "2026-11-14",
+ "as_of": "2026-12-09",
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "index_version": "2026.11.13",
- "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (116 entries), relative to the most-exploited vendor; 34 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
+ "index_version": "2026.12.09",
+ "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (118 entries), relative to the most-exploited vendor; 34 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
  "tiers": [
   {
    "tier": "S",
    "range": "4+",
    "items": [
     {
-     "name": "Microsoft",
-     "by": "Windows",
+     "name": "Cisco",
+     "by": "Secure Email Gateway",
      "score": "8"
     },
     {
-     "name": "Cisco",
-     "by": "Secure Email Gateway",
-     "score": "7"
+     "name": "Microsoft",
+     "by": ".NET Framework",
+     "score": "6"
     },
     {
      "name": "Linux",
      "by": "Kernel",
-     "score": "6"
-    },
-    {
-     "name": "Citrix",
-     "by": "NetScaler",
      "score": "5"
     },
     {
-     "name": "Google",
-     "by": "Chromium V8",
+     "name": "Mitel",
+     "by": "MiCollab",
      "score": "5"
-    },
-    {
-     "name": "JFrog",
-     "by": "Artifactory",
-     "score": "4"
     },
     {
      "name": "Plex",
@@ -52,13 +42,8 @@
    "range": "3",
    "items": [
     {
-     "name": "Adobe",
-     "by": "Commerce and Magento",
-     "score": "3"
-    },
-    {
-     "name": "Apple",
-     "by": "Multiple Products",
+     "name": "Apache",
+     "by": "Roller",
      "score": "3"
     },
     {
@@ -67,8 +52,23 @@
      "score": "3"
     },
     {
-     "name": "Fortinet",
-     "by": "Multiple Products",
+     "name": "Citrix",
+     "by": "NetScaler",
+     "score": "3"
+    },
+    {
+     "name": "Danfoss",
+     "by": "AK-SM 800A Series",
+     "score": "3"
+    },
+    {
+     "name": "F5",
+     "by": "BIG-IP APM",
+     "score": "3"
+    },
+    {
+     "name": "Google",
+     "by": "Chromium",
      "score": "3"
     },
     {
@@ -80,11 +80,6 @@
      "name": "MikroTik",
      "by": "RouterOS",
      "score": "3"
-    },
-    {
-     "name": "SonicWall",
-     "by": "SMA1000 Appliances",
-     "score": "3"
     }
    ]
   },
@@ -93,8 +88,23 @@
    "range": "2",
    "items": [
     {
+     "name": "Acronis",
+     "by": "Acronis Backup",
+     "score": "2"
+    },
+    {
+     "name": "Adobe",
+     "by": "Commerce and Magento",
+     "score": "2"
+    },
+    {
      "name": "Ahsay",
      "by": "AhsayCBS",
+     "score": "2"
+    },
+    {
+     "name": "Apple",
+     "by": "Multiple Products",
      "score": "2"
     },
     {
@@ -109,7 +119,17 @@
     },
     {
      "name": "Broadcom",
-     "by": "VMware ESX",
+     "by": "VMware vCenter",
+     "score": "2"
+    },
+    {
+     "name": "Drupal",
+     "by": "Core",
+     "score": "2"
+    },
+    {
+     "name": "Fortinet",
+     "by": "Multiple Products",
      "score": "2"
     },
     {
@@ -118,23 +138,23 @@
      "score": "2"
     },
     {
+     "name": "JFrog",
+     "by": "Artifactory",
+     "score": "2"
+    },
+    {
+     "name": "OSGeo",
+     "by": "GeoServer",
+     "score": "2"
+    },
+    {
      "name": "PHP Group",
      "by": "PHP",
      "score": "2"
     },
     {
-     "name": "PaperCut",
-     "by": "NG/MF",
-     "score": "2"
-    },
-    {
-     "name": "Red Hat",
-     "by": "Automatic Bug Reporting Tool",
-     "score": "2"
-    },
-    {
-     "name": "TrueConf",
-     "by": "Server",
+     "name": "Ping Identity",
+     "by": "PingIDM",
      "score": "2"
     },
     {
@@ -158,7 +178,12 @@
     {
      "name": "Linux Kernel",
      "by": "",
-     "score": "6"
+     "score": "5"
+    },
+    {
+     "name": "Mitel MiCollab",
+     "by": "",
+     "score": "5"
     },
     {
      "name": "Plex Media Server",
@@ -166,14 +191,14 @@
      "score": "4"
     },
     {
-     "name": "Citrix NetScaler",
+     "name": "Cisco Secure Email Gateway",
      "by": "",
-     "score": "4"
+     "score": "3"
     },
     {
-     "name": "JFrog Artifactory",
+     "name": "Danfoss AK-SM 800A Series",
      "by": "",
-     "score": "4"
+     "score": "3"
     },
     {
      "name": "Check Point Multiple Products",
@@ -186,12 +211,7 @@
      "score": "3"
     },
     {
-     "name": "Adobe Commerce and Magento",
-     "by": "",
-     "score": "3"
-    },
-    {
-     "name": "Microsoft Windows",
+     "name": "Citrix NetScaler",
      "by": "",
      "score": "3"
     },
@@ -201,7 +221,7 @@
      "score": "3"
     },
     {
-     "name": "Apple Multiple Products",
+     "name": "F5 BIG-IP APM",
      "by": "",
      "score": "2"
     }
@@ -212,7 +232,7 @@
    "measure": "vendors with KEV entries tied to ransomware campaigns",
    "items": [
     {
-     "name": "Broadcom",
+     "name": "Synology",
      "by": "",
      "score": "1"
     }
@@ -223,54 +243,54 @@
    "measure": "latest KEV additions",
    "items": [
     {
-     "name": "CVE-2026-123039",
-     "by": "Check Point Multiple Products",
-     "score": "2026-11-13"
+     "name": "CVE-2026-52910",
+     "by": "Linux Kernel",
+     "score": "2026-12-09"
     },
     {
-     "name": "CVE-2026-114713",
-     "by": "UnrealIRCd UnrealIRCd",
-     "score": "2026-11-13"
+     "name": "CVE-2026-23871",
+     "by": "Meta Platforms WhatsApp",
+     "score": "2026-12-09"
     },
     {
-     "name": "CVE-2026-20320",
-     "by": "Cisco BroadWorks",
-     "score": "2026-11-10"
+     "name": "CVE-2026-145717",
+     "by": "F5 BIG-IP APM",
+     "score": "2026-12-09"
     },
     {
-     "name": "CVE-2026-125350",
-     "by": "Google Chromium",
-     "score": "2026-11-10"
+     "name": "CVE-2026-144435",
+     "by": "F5 AI Guardrails and Red Team",
+     "score": "2026-12-09"
     },
     {
-     "name": "CVE-2026-124194",
-     "by": "Microsoft Office",
-     "score": "2026-11-10"
+     "name": "CVE-2026-142748",
+     "by": "Microsoft .NET Framework",
+     "score": "2026-12-09"
     },
     {
-     "name": "CVE-2026-116606",
-     "by": "Barracuda Networks Barracuda Email Security Gateway (ESG)",
-     "score": "2026-11-10"
+     "name": "CVE-2026-131530",
+     "by": "Cisco Secure Email Gateway",
+     "score": "2026-12-09"
     },
     {
-     "name": "CVE-2026-111793",
-     "by": "Openwave Messaging Limited Webtop Media Transcoder",
-     "score": "2026-11-10"
+     "name": "CVE-2026-145693",
+     "by": "Microsoft Exchange Server",
+     "score": "2026-12-07"
     },
     {
-     "name": "CVE-2026-111560",
-     "by": "Barracuda Networks Multiple Products",
-     "score": "2026-11-10"
+     "name": "CVE-2026-80326",
+     "by": "Ping Identity PingIDM",
+     "score": "2026-12-04"
     },
     {
-     "name": "CVE-2026-123218",
-     "by": "IBM Aspera Faspex",
-     "score": "2026-11-09"
+     "name": "CVE-2026-80325",
+     "by": "Ping Identity PingIDM",
+     "score": "2026-12-04"
     },
     {
-     "name": "CVE-2026-123158",
-     "by": "OpenBSD OpenSSH",
-     "score": "2026-11-09"
+     "name": "CVE-2026-139934",
+     "by": "Microsoft Azure API Management (APIM)",
+     "score": "2026-12-04"
     }
    ]
   }

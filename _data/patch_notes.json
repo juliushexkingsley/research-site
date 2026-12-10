@@ -1,5 +1,252 @@
 [
  {
+  "date": "2026-12-09",
+  "meta": "cybersecurity",
+  "title": "Cybersecurity: what attackers exploit",
+  "data_as_of": "2026-12-09",
+  "changes": [
+   {
+    "kind": "new",
+    "name": "F5",
+    "text": "enters A"
+   },
+   {
+    "kind": "down",
+    "name": "Citrix",
+    "text": "S → A"
+   },
+   {
+    "kind": "down",
+    "name": "Google",
+    "text": "S → A"
+   },
+   {
+    "kind": "down",
+    "name": "Fortinet",
+    "text": "A → B"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "meta": "cybersecurity",
+  "title": "Cybersecurity: what attackers exploit",
+  "data_as_of": "2026-12-08",
+  "changes": [
+   {
+    "kind": "down",
+    "name": "Adobe",
+    "text": "A → B"
+   },
+   {
+    "kind": "out",
+    "name": "N-able",
+    "text": "leaves the list (was B)"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "meta": "cybersecurity",
+  "title": "Cybersecurity: what attackers exploit",
+  "data_as_of": "2026-12-04",
+  "changes": [
+   {
+    "kind": "new",
+    "name": "Ping Identity",
+    "text": "enters B"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "meta": "cybersecurity",
+  "title": "Cybersecurity: what attackers exploit",
+  "data_as_of": "2026-12-04",
+  "changes": [
+   {
+    "kind": "new",
+    "name": "Acronis",
+    "text": "enters B"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "meta": "cybersecurity",
+  "title": "Cybersecurity: what attackers exploit",
+  "data_as_of": "2026-12-02",
+  "changes": [
+   {
+    "kind": "down",
+    "name": "JFrog",
+    "text": "A → B"
+   },
+   {
+    "kind": "out",
+    "name": "SonicWall",
+    "text": "leaves the list (was A)"
+   },
+   {
+    "kind": "out",
+    "name": "BerriAI",
+    "text": "leaves the list (was B)"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-30",
+  "meta": "cybersecurity",
+  "title": "Cybersecurity: what attackers exploit",
+  "data_as_of": "2026-11-30",
+  "changes": [
+   {
+    "kind": "out",
+    "name": "PaperCut",
+    "text": "leaves the list (was B)"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-27",
+  "meta": "cybersecurity",
+  "title": "Cybersecurity: what attackers exploit",
+  "data_as_of": "2026-11-27",
+  "changes": [
+   {
+    "kind": "new",
+    "name": "Drupal",
+    "text": "enters B"
+   },
+   {
+    "kind": "new",
+    "name": "OSGeo",
+    "text": "enters B"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-26",
+  "meta": "cybersecurity",
+  "title": "Cybersecurity: what attackers exploit",
+  "data_as_of": "2026-11-26",
+  "changes": [
+   {
+    "kind": "down",
+    "name": "JFrog",
+    "text": "S → A"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-25",
+  "meta": "cybersecurity",
+  "title": "Cybersecurity: what attackers exploit",
+  "data_as_of": "2026-11-25",
+  "changes": [
+   {
+    "kind": "new",
+    "name": "Mitel",
+    "text": "enters S"
+   },
+   {
+    "kind": "new",
+    "name": "Danfoss",
+    "text": "enters A"
+   },
+   {
+    "kind": "out",
+    "name": "Red Hat",
+    "text": "leaves the list (was B)"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-23",
+  "meta": "cybersecurity",
+  "title": "Cybersecurity: what attackers exploit",
+  "data_as_of": "2026-11-23",
+  "changes": [
+   {
+    "kind": "new",
+    "name": "N-able",
+    "text": "enters B"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-20",
+  "meta": "cybersecurity",
+  "title": "Cybersecurity: what attackers exploit",
+  "data_as_of": "2026-11-20",
+  "changes": [
+   {
+    "kind": "new",
+    "name": "Broadcom",
+    "text": "enters B"
+   },
+   {
+    "kind": "up",
+    "name": "Apache",
+    "text": "B → A"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-19",
+  "meta": "cybersecurity",
+  "title": "Cybersecurity: what attackers exploit",
+  "data_as_of": "2026-11-19",
+  "changes": [
+   {
+    "kind": "out",
+    "name": "TrueConf",
+    "text": "leaves the list (was B)"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-18",
+  "meta": "cybersecurity",
+  "title": "Cybersecurity: what attackers exploit",
+  "data_as_of": "2026-11-18",
+  "changes": [
+   {
+    "kind": "new",
+    "name": "Apache",
+    "text": "enters B"
+   },
+   {
+    "kind": "new",
+    "name": "BerriAI",
+    "text": "enters B"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-17",
+  "meta": "cybersecurity",
+  "title": "Cybersecurity: what attackers exploit",
+  "data_as_of": "2026-11-17",
+  "changes": [
+   {
+    "kind": "leader",
+    "name": "Cisco",
+    "text": "new #1 (was Microsoft)"
+   },
+   {
+    "kind": "down",
+    "name": "Apple",
+    "text": "A → B"
+   },
+   {
+    "kind": "out",
+    "name": "Broadcom",
+    "text": "leaves the list (was B)"
+   }
+  ]
+ },
+ {
   "date": "2026-11-13",
   "meta": "cybersecurity",
   "title": "Cybersecurity: what attackers exploit",
