@@ -1,5 +1,38 @@
 [
  {
+  "date": "2026-12-11",
+  "meta": "cybersecurity",
+  "title": "Cybersecurity: what attackers exploit",
+  "data_as_of": "2026-12-11",
+  "changes": [
+   {
+    "kind": "new",
+    "name": "Palo Alto Networks",
+    "text": "enters B"
+   },
+   {
+    "kind": "up",
+    "name": "Fortinet",
+    "text": "B → A"
+   },
+   {
+    "kind": "out",
+    "name": "MikroTik",
+    "text": "leaves the list (was A)"
+   },
+   {
+    "kind": "out",
+    "name": "GitLab",
+    "text": "leaves the list (was B)"
+   },
+   {
+    "kind": "out",
+    "name": "JFrog",
+    "text": "leaves the list (was B)"
+   }
+  ]
+ },
+ {
   "date": "2026-12-09",
   "meta": "cybersecurity",
   "title": "Cybersecurity: what attackers exploit",

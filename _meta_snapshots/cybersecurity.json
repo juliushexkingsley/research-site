@@ -1,10 +1,10 @@
 {
  "title": "Cybersecurity: what attackers exploit",
- "as_of": "2026-12-09",
+ "as_of": "2026-12-11",
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "index_version": "2026.12.09",
- "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (118 entries), relative to the most-exploited vendor; 34 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
+ "index_version": "2026.12.10",
+ "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (116 entries), relative to the most-exploited vendor; 35 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
  "tiers": [
   {
    "tier": "S",
@@ -17,8 +17,8 @@
     },
     {
      "name": "Microsoft",
-     "by": ".NET Framework",
-     "score": "6"
+     "by": "Windows",
+     "score": "7"
     },
     {
      "name": "Linux",
@@ -67,6 +67,11 @@
      "score": "3"
     },
     {
+     "name": "Fortinet",
+     "by": "FortiAnalyzer and FortiManager",
+     "score": "3"
+    },
+    {
      "name": "Google",
      "by": "Chromium",
      "score": "3"
@@ -74,11 +79,6 @@
     {
      "name": "Ivanti",
      "by": "Connect Secure",
-     "score": "3"
-    },
-    {
-     "name": "MikroTik",
-     "by": "RouterOS",
      "score": "3"
     }
    ]
@@ -128,21 +128,6 @@
      "score": "2"
     },
     {
-     "name": "Fortinet",
-     "by": "Multiple Products",
-     "score": "2"
-    },
-    {
-     "name": "GitLab",
-     "by": "Community Edition and Enterprise Edition",
-     "score": "2"
-    },
-    {
-     "name": "JFrog",
-     "by": "Artifactory",
-     "score": "2"
-    },
-    {
      "name": "OSGeo",
      "by": "GeoServer",
      "score": "2"
@@ -150,6 +135,11 @@
     {
      "name": "PHP Group",
      "by": "PHP",
+     "score": "2"
+    },
+    {
+     "name": "Palo Alto Networks",
+     "by": "PAN-OS",
      "score": "2"
     },
     {
@@ -216,12 +206,12 @@
      "score": "3"
     },
     {
-     "name": "MikroTik RouterOS",
+     "name": "Microsoft Windows",
      "by": "",
-     "score": "3"
+     "score": "2"
     },
     {
-     "name": "F5 BIG-IP APM",
+     "name": "Palo Alto Networks PAN-OS",
      "by": "",
      "score": "2"
     }
@@ -231,6 +221,11 @@
    "title": "Used by ransomware",
    "measure": "vendors with KEV entries tied to ransomware campaigns",
    "items": [
+    {
+     "name": "Microsoft",
+     "by": "",
+     "score": "1"
+    },
     {
      "name": "Synology",
      "by": "",
@@ -242,6 +237,26 @@
    "title": "Newest exploited",
    "measure": "latest KEV additions",
    "items": [
+    {
+     "name": "CVE-2026-147577",
+     "by": "Fortinet FortiAnalyzer and FortiManager",
+     "score": "2026-12-10"
+    },
+    {
+     "name": "CVE-2026-136858",
+     "by": "JetBrains TeamCity",
+     "score": "2026-12-10"
+    },
+    {
+     "name": "CVE-2026-105519",
+     "by": "Microsoft Windows",
+     "score": "2026-12-10"
+    },
+    {
+     "name": "CVE-2026-0342",
+     "by": "Palo Alto Networks PAN-OS",
+     "score": "2026-12-10"
+    },
     {
      "name": "CVE-2026-52910",
      "by": "Linux Kernel",
@@ -271,26 +286,6 @@
      "name": "CVE-2026-131530",
      "by": "Cisco Secure Email Gateway",
      "score": "2026-12-09"
-    },
-    {
-     "name": "CVE-2026-145693",
-     "by": "Microsoft Exchange Server",
-     "score": "2026-12-07"
-    },
-    {
-     "name": "CVE-2026-80326",
-     "by": "Ping Identity PingIDM",
-     "score": "2026-12-04"
-    },
-    {
-     "name": "CVE-2026-80325",
-     "by": "Ping Identity PingIDM",
-     "score": "2026-12-04"
-    },
-    {
-     "name": "CVE-2026-139934",
-     "by": "Microsoft Azure API Management (APIM)",
-     "score": "2026-12-04"
     }
    ]
   }
