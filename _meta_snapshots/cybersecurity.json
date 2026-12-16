@@ -1,24 +1,24 @@
 {
  "title": "Cybersecurity: what attackers exploit",
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
  "index_version": "2026.12.15",
- "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (116 entries), relative to the most-exploited vendor; 36 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
+ "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (115 entries), relative to the most-exploited vendor; 36 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
  "tiers": [
   {
    "tier": "S",
    "range": "4+",
    "items": [
     {
-     "name": "Cisco",
-     "by": "Secure Email Gateway",
-     "score": "7"
-    },
-    {
      "name": "Microsoft",
      "by": "Windows",
      "score": "7"
+    },
+    {
+     "name": "Cisco",
+     "by": "Secure Email Gateway",
+     "score": "6"
     },
     {
      "name": "Linux",
@@ -47,6 +47,11 @@
      "score": "3"
     },
     {
+     "name": "Broadcom",
+     "by": "VMware vCenter Server",
+     "score": "3"
+    },
+    {
      "name": "Check Point",
      "by": "Multiple Products",
      "score": "3"
@@ -72,11 +77,6 @@
      "score": "3"
     },
     {
-     "name": "Google",
-     "by": "Chromium",
-     "score": "3"
-    },
-    {
      "name": "Ivanti",
      "by": "Connect Secure",
      "score": "3"
@@ -87,11 +87,6 @@
    "tier": "B",
    "range": "2",
    "items": [
-    {
-     "name": "Acronis",
-     "by": "Acronis Backup",
-     "score": "2"
-    },
     {
      "name": "Adobe",
      "by": "Commerce and Magento",
@@ -118,13 +113,18 @@
      "score": "2"
     },
     {
-     "name": "Broadcom",
-     "by": "VMware vCenter",
+     "name": "Drupal",
+     "by": "Core",
      "score": "2"
     },
     {
-     "name": "Drupal",
-     "by": "Core",
+     "name": "Google",
+     "by": "Chromium",
+     "score": "2"
+    },
+    {
+     "name": "ONLYOFFICE",
+     "by": "Workspace",
      "score": "2"
     },
     {
@@ -238,6 +238,16 @@
    "measure": "latest KEV additions",
    "items": [
     {
+     "name": "CVE-2026-142119",
+     "by": "ONLYOFFICE Workspace",
+     "score": "2026-12-15"
+    },
+    {
+     "name": "CVE-2026-123903",
+     "by": "Broadcom VMware vCenter Server",
+     "score": "2026-12-15"
+    },
+    {
      "name": "CVE-2026-140097",
      "by": "Vite Vite",
      "score": "2026-12-11"
@@ -275,16 +285,6 @@
     {
      "name": "CVE-2026-145717",
      "by": "F5 BIG-IP APM",
-     "score": "2026-12-09"
-    },
-    {
-     "name": "CVE-2026-144435",
-     "by": "F5 AI Guardrails and Red Team",
-     "score": "2026-12-09"
-    },
-    {
-     "name": "CVE-2026-142748",
-     "by": "Microsoft .NET Framework",
      "score": "2026-12-09"
     }
    ]

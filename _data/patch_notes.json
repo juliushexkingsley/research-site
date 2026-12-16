@@ -1,5 +1,38 @@
 [
  {
+  "date": "2026-12-16",
+  "meta": "cybersecurity",
+  "title": "Cybersecurity: what attackers exploit",
+  "data_as_of": "2026-12-16",
+  "changes": [
+   {
+    "kind": "leader",
+    "name": "Microsoft",
+    "text": "new #1 (was Cisco)"
+   },
+   {
+    "kind": "new",
+    "name": "ONLYOFFICE",
+    "text": "enters B"
+   },
+   {
+    "kind": "up",
+    "name": "Broadcom",
+    "text": "B → A"
+   },
+   {
+    "kind": "down",
+    "name": "Google",
+    "text": "A → B"
+   },
+   {
+    "kind": "out",
+    "name": "Acronis",
+    "text": "leaves the list (was B)"
+   }
+  ]
+ },
+ {
   "date": "2026-12-11",
   "meta": "cybersecurity",
   "title": "Cybersecurity: what attackers exploit",
