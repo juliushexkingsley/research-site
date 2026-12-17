@@ -1,5 +1,63 @@
 [
  {
+  "date": "2026-12-17",
+  "meta": "cybersecurity",
+  "title": "Cybersecurity: what attackers exploit",
+  "data_as_of": "2026-12-17",
+  "changes": [
+   {
+    "kind": "new",
+    "name": "Liferay",
+    "text": "enters A"
+   },
+   {
+    "kind": "new",
+    "name": "SAP",
+    "text": "enters B"
+   },
+   {
+    "kind": "new",
+    "name": "Veeam",
+    "text": "enters B"
+   },
+   {
+    "kind": "new",
+    "name": "Zyxel",
+    "text": "enters B"
+   },
+   {
+    "kind": "up",
+    "name": "Apache",
+    "text": "A → S"
+   },
+   {
+    "kind": "up",
+    "name": "Apple",
+    "text": "B → S"
+   },
+   {
+    "kind": "up",
+    "name": "F5",
+    "text": "A → S"
+   },
+   {
+    "kind": "up",
+    "name": "Fortinet",
+    "text": "A → S"
+   },
+   {
+    "kind": "up",
+    "name": "Adobe",
+    "text": "B → A"
+   },
+   {
+    "kind": "up",
+    "name": "Google",
+    "text": "B → A"
+   }
+  ]
+ },
+ {
   "date": "2026-12-16",
   "meta": "cybersecurity",
   "title": "Cybersecurity: what attackers exploit",

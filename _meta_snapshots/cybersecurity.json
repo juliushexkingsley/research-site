@@ -1,10 +1,10 @@
 {
  "title": "Cybersecurity: what attackers exploit",
- "as_of": "2026-12-16",
+ "as_of": "2026-12-17",
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "index_version": "2026.12.15",
- "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (115 entries), relative to the most-exploited vendor; 36 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
+ "index_version": "2026.12.16",
+ "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (137 entries), relative to the most-exploited vendor; 39 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
  "tiers": [
   {
    "tier": "S",
@@ -13,12 +13,17 @@
     {
      "name": "Microsoft",
      "by": "Windows",
-     "score": "7"
+     "score": "8"
     },
     {
      "name": "Cisco",
      "by": "Secure Email Gateway",
-     "score": "6"
+     "score": "7"
+    },
+    {
+     "name": "Apache",
+     "by": "HTTP Server",
+     "score": "5"
     },
     {
      "name": "Linux",
@@ -29,6 +34,21 @@
      "name": "Mitel",
      "by": "MiCollab",
      "score": "5"
+    },
+    {
+     "name": "Apple",
+     "by": "Multiple Products",
+     "score": "4"
+    },
+    {
+     "name": "F5",
+     "by": "BIG-IP APM",
+     "score": "4"
+    },
+    {
+     "name": "Fortinet",
+     "by": "FortiWeb",
+     "score": "4"
     },
     {
      "name": "Plex",
@@ -42,8 +62,8 @@
    "range": "3",
    "items": [
     {
-     "name": "Apache",
-     "by": "Roller",
+     "name": "Adobe",
+     "by": "Commerce and Magento",
      "score": "3"
     },
     {
@@ -67,18 +87,18 @@
      "score": "3"
     },
     {
-     "name": "F5",
-     "by": "BIG-IP APM",
-     "score": "3"
-    },
-    {
-     "name": "Fortinet",
-     "by": "FortiAnalyzer and FortiManager",
+     "name": "Google",
+     "by": "Chromium",
      "score": "3"
     },
     {
      "name": "Ivanti",
      "by": "Connect Secure",
+     "score": "3"
+    },
+    {
+     "name": "Liferay",
+     "by": "Portal and DXP",
      "score": "3"
     }
    ]
@@ -88,18 +108,8 @@
    "range": "2",
    "items": [
     {
-     "name": "Adobe",
-     "by": "Commerce and Magento",
-     "score": "2"
-    },
-    {
      "name": "Ahsay",
      "by": "AhsayCBS",
-     "score": "2"
-    },
-    {
-     "name": "Apple",
-     "by": "Multiple Products",
      "score": "2"
     },
     {
@@ -115,11 +125,6 @@
     {
      "name": "Drupal",
      "by": "Core",
-     "score": "2"
-    },
-    {
-     "name": "Google",
-     "by": "Chromium",
      "score": "2"
     },
     {
@@ -148,6 +153,16 @@
      "score": "2"
     },
     {
+     "name": "SAP",
+     "by": "NetWeaver AS ABAP and ABAP Platform",
+     "score": "2"
+    },
+    {
+     "name": "Veeam",
+     "by": "Service Provider Console",
+     "score": "2"
+    },
+    {
      "name": "WordPress",
      "by": "WordPress Core",
      "score": "2"
@@ -155,6 +170,11 @@
     {
      "name": "Zammad GmbH",
      "by": "Zammad",
+     "score": "2"
+    },
+    {
+     "name": "Zyxel",
+     "by": "Multiple Firewalls",
      "score": "2"
     }
    ]
@@ -176,9 +196,24 @@
      "score": "5"
     },
     {
+     "name": "Apple Multiple Products",
+     "by": "",
+     "score": "4"
+    },
+    {
      "name": "Plex Media Server",
      "by": "",
      "score": "4"
+    },
+    {
+     "name": "Microsoft Windows",
+     "by": "",
+     "score": "3"
+    },
+    {
+     "name": "Liferay Portal and DXP",
+     "by": "",
+     "score": "3"
     },
     {
      "name": "Danfoss AK-SM 800A Series",
@@ -199,21 +234,6 @@
      "name": "Citrix NetScaler",
      "by": "",
      "score": "3"
-    },
-    {
-     "name": "Microsoft Windows",
-     "by": "",
-     "score": "2"
-    },
-    {
-     "name": "Palo Alto Networks PAN-OS",
-     "by": "",
-     "score": "2"
-    },
-    {
-     "name": "F5 BIG-IP APM",
-     "by": "",
-     "score": "2"
     }
    ]
   },
@@ -238,54 +258,54 @@
    "measure": "latest KEV additions",
    "items": [
     {
-     "name": "CVE-2026-142119",
-     "by": "ONLYOFFICE Workspace",
-     "score": "2026-12-15"
+     "name": "CVE-2026-86934",
+     "by": "Claris FileMaker Server",
+     "score": "2026-12-16"
     },
     {
-     "name": "CVE-2026-123903",
-     "by": "Broadcom VMware vCenter Server",
-     "score": "2026-12-15"
+     "name": "CVE-2026-58073",
+     "by": "Veeam Service Provider Console",
+     "score": "2026-12-16"
     },
     {
-     "name": "CVE-2026-140097",
-     "by": "Vite Vite",
-     "score": "2026-12-11"
+     "name": "CVE-2026-58072",
+     "by": "Veeam Service Provider Console",
+     "score": "2026-12-16"
     },
     {
-     "name": "CVE-2026-147577",
-     "by": "Fortinet FortiAnalyzer and FortiManager",
-     "score": "2026-12-10"
+     "name": "CVE-2026-41225",
+     "by": "F5 BIG-IP",
+     "score": "2026-12-16"
     },
     {
-     "name": "CVE-2026-136858",
-     "by": "JetBrains TeamCity",
-     "score": "2026-12-10"
-    },
-    {
-     "name": "CVE-2026-105519",
+     "name": "CVE-2026-145705",
      "by": "Microsoft Windows",
-     "score": "2026-12-10"
+     "score": "2026-12-16"
     },
     {
-     "name": "CVE-2026-0342",
-     "by": "Palo Alto Networks PAN-OS",
-     "score": "2026-12-10"
+     "name": "CVE-2026-142383",
+     "by": "Fortinet FortiWeb",
+     "score": "2026-12-16"
     },
     {
-     "name": "CVE-2026-52910",
-     "by": "Linux Kernel",
-     "score": "2026-12-09"
+     "name": "CVE-2026-131524",
+     "by": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software a",
+     "score": "2026-12-16"
     },
     {
-     "name": "CVE-2026-23871",
-     "by": "Meta Platforms WhatsApp",
-     "score": "2026-12-09"
+     "name": "CVE-2026-120017",
+     "by": "SAP NetWeaver AS ABAP and ABAP Platform",
+     "score": "2026-12-16"
     },
     {
-     "name": "CVE-2026-145717",
-     "by": "F5 BIG-IP APM",
-     "score": "2026-12-09"
+     "name": "CVE-2025-54249",
+     "by": "Adobe Experience Manager",
+     "score": "2026-12-16"
+    },
+    {
+     "name": "CVE-2025-46337",
+     "by": "ADOdb ADOdb",
+     "score": "2026-12-16"
     }
    ]
   }
