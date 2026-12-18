@@ -1,9 +1,9 @@
 {
  "title": "Cybersecurity: what attackers exploit",
- "as_of": "2026-12-17",
+ "as_of": "2026-12-18",
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "index_version": "2026.12.16",
+ "index_version": "2026.12.17",
  "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (137 entries), relative to the most-exploited vendor; 39 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
  "tiers": [
   {
@@ -23,11 +23,6 @@
     {
      "name": "Apache",
      "by": "HTTP Server",
-     "score": "5"
-    },
-    {
-     "name": "Linux",
-     "by": "Kernel",
      "score": "5"
     },
     {
@@ -67,6 +62,11 @@
      "score": "3"
     },
     {
+     "name": "Barracuda Networks",
+     "by": "Email Security Gateway (ESG)",
+     "score": "3"
+    },
+    {
      "name": "Broadcom",
      "by": "VMware vCenter Server",
      "score": "3"
@@ -87,6 +87,11 @@
      "score": "3"
     },
     {
+     "name": "Drupal",
+     "by": "Core",
+     "score": "3"
+    },
+    {
      "name": "Google",
      "by": "Chromium",
      "score": "3"
@@ -99,6 +104,11 @@
     {
      "name": "Liferay",
      "by": "Portal and DXP",
+     "score": "3"
+    },
+    {
+     "name": "Ping Identity",
+     "by": "PingIDM",
      "score": "3"
     }
    ]
@@ -118,13 +128,8 @@
      "score": "2"
     },
     {
-     "name": "Barracuda Networks",
-     "by": "Barracuda Email Security Gateway (ESG)",
-     "score": "2"
-    },
-    {
-     "name": "Drupal",
-     "by": "Core",
+     "name": "Linux",
+     "by": "Kernel",
      "score": "2"
     },
     {
@@ -145,11 +150,6 @@
     {
      "name": "Palo Alto Networks",
      "by": "PAN-OS",
-     "score": "2"
-    },
-    {
-     "name": "Ping Identity",
-     "by": "PingIDM",
      "score": "2"
     },
     {
@@ -186,11 +186,6 @@
    "measure": "KEV additions, last 90 days",
    "items": [
     {
-     "name": "Linux Kernel",
-     "by": "",
-     "score": "5"
-    },
-    {
      "name": "Mitel MiCollab",
      "by": "",
      "score": "5"
@@ -204,6 +199,11 @@
      "name": "Plex Media Server",
      "by": "",
      "score": "4"
+    },
+    {
+     "name": "Drupal Core",
+     "by": "",
+     "score": "3"
     },
     {
      "name": "Microsoft Windows",
@@ -258,6 +258,21 @@
    "measure": "latest KEV additions",
    "items": [
     {
+     "name": "CVE-2026-154269",
+     "by": "Drupal Core",
+     "score": "2026-12-17"
+    },
+    {
+     "name": "CVE-2026-151754",
+     "by": "Barracuda Networks Email Security Gateway (ESG)",
+     "score": "2026-12-17"
+    },
+    {
+     "name": "CVE-2026-133146",
+     "by": "Ping Identity PingAM",
+     "score": "2026-12-17"
+    },
+    {
      "name": "CVE-2026-86934",
      "by": "Claris FileMaker Server",
      "score": "2026-12-16"
@@ -290,21 +305,6 @@
     {
      "name": "CVE-2026-131524",
      "by": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software a",
-     "score": "2026-12-16"
-    },
-    {
-     "name": "CVE-2026-120017",
-     "by": "SAP NetWeaver AS ABAP and ABAP Platform",
-     "score": "2026-12-16"
-    },
-    {
-     "name": "CVE-2025-54249",
-     "by": "Adobe Experience Manager",
-     "score": "2026-12-16"
-    },
-    {
-     "name": "CVE-2025-46337",
-     "by": "ADOdb ADOdb",
      "score": "2026-12-16"
     }
    ]

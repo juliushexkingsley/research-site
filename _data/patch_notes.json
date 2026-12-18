@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-18",
+  "meta": "cybersecurity",
+  "title": "Cybersecurity: what attackers exploit",
+  "data_as_of": "2026-12-18",
+  "changes": [
+   {
+    "kind": "up",
+    "name": "Barracuda Networks",
+    "text": "B → A"
+   },
+   {
+    "kind": "up",
+    "name": "Drupal",
+    "text": "B → A"
+   },
+   {
+    "kind": "up",
+    "name": "Ping Identity",
+    "text": "B → A"
+   },
+   {
+    "kind": "down",
+    "name": "Linux",
+    "text": "S → B"
+   }
+  ]
+ },
+ {
   "date": "2026-12-17",
   "meta": "cybersecurity",
   "title": "Cybersecurity: what attackers exploit",
