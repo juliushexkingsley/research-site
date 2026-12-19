@@ -1,15 +1,20 @@
 {
  "title": "Cybersecurity: what attackers exploit",
- "as_of": "2026-12-18",
+ "as_of": "2026-12-19",
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "index_version": "2026.12.17",
- "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (137 entries), relative to the most-exploited vendor; 39 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
+ "index_version": "2026.12.18",
+ "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (145 entries), relative to the most-exploited vendor; 39 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
  "tiers": [
   {
    "tier": "S",
-   "range": "4+",
+   "range": "7+",
    "items": [
+    {
+     "name": "Mitel",
+     "by": "MiCollab",
+     "score": "13"
+    },
     {
      "name": "Microsoft",
      "by": "Windows",
@@ -19,17 +24,24 @@
      "name": "Cisco",
      "by": "Secure Email Gateway",
      "score": "7"
-    },
+    }
+   ]
+  },
+  {
+   "tier": "A",
+   "range": "5–6",
+   "items": [
     {
      "name": "Apache",
      "by": "HTTP Server",
      "score": "5"
-    },
-    {
-     "name": "Mitel",
-     "by": "MiCollab",
-     "score": "5"
-    },
+    }
+   ]
+  },
+  {
+   "tier": "B",
+   "range": "2–4",
+   "items": [
     {
      "name": "Apple",
      "by": "Multiple Products",
@@ -49,13 +61,12 @@
      "name": "Plex",
      "by": "Media Server",
      "score": "4"
-    }
-   ]
-  },
-  {
-   "tier": "A",
-   "range": "3",
-   "items": [
+    },
+    {
+     "name": "Acronis",
+     "by": "Acronis Backup",
+     "score": "3"
+    },
     {
      "name": "Adobe",
      "by": "Commerce and Magento",
@@ -106,17 +117,6 @@
      "by": "Portal and DXP",
      "score": "3"
     },
-    {
-     "name": "Ping Identity",
-     "by": "PingIDM",
-     "score": "3"
-    }
-   ]
-  },
-  {
-   "tier": "B",
-   "range": "2",
-   "items": [
     {
      "name": "Ahsay",
      "by": "AhsayCBS",
@@ -188,7 +188,7 @@
     {
      "name": "Mitel MiCollab",
      "by": "",
-     "score": "5"
+     "score": "12"
     },
     {
      "name": "Apple Multiple Products",
@@ -199,6 +199,11 @@
      "name": "Plex Media Server",
      "by": "",
      "score": "4"
+    },
+    {
+     "name": "Acronis Acronis Backup",
+     "by": "",
+     "score": "3"
     },
     {
      "name": "Drupal Core",
@@ -229,11 +234,6 @@
      "name": "Ivanti Connect Secure",
      "by": "",
      "score": "3"
-    },
-    {
-     "name": "Citrix NetScaler",
-     "by": "",
-     "score": "3"
     }
    ]
   },
@@ -258,54 +258,54 @@
    "measure": "latest KEV additions",
    "items": [
     {
-     "name": "CVE-2026-154269",
-     "by": "Drupal Core",
-     "score": "2026-12-17"
+     "name": "CVE-2026-155117",
+     "by": "Mitel MiCollab",
+     "score": "2026-12-18"
     },
     {
-     "name": "CVE-2026-151754",
-     "by": "Barracuda Networks Email Security Gateway (ESG)",
-     "score": "2026-12-17"
+     "name": "CVE-2026-155112",
+     "by": "Mitel MiCollab",
+     "score": "2026-12-18"
     },
     {
-     "name": "CVE-2026-133146",
-     "by": "Ping Identity PingAM",
-     "score": "2026-12-17"
+     "name": "CVE-2026-155111",
+     "by": "Mitel MiCollab",
+     "score": "2026-12-18"
     },
     {
-     "name": "CVE-2026-86934",
-     "by": "Claris FileMaker Server",
-     "score": "2026-12-16"
+     "name": "CVE-2026-152079",
+     "by": "Acronis Acronis Backup",
+     "score": "2026-12-18"
     },
     {
-     "name": "CVE-2026-58073",
-     "by": "Veeam Service Provider Console",
-     "score": "2026-12-16"
+     "name": "CVE-2026-152070",
+     "by": "Acronis Acronis Backup",
+     "score": "2026-12-18"
     },
     {
-     "name": "CVE-2026-58072",
-     "by": "Veeam Service Provider Console",
-     "score": "2026-12-16"
+     "name": "CVE-2026-146888",
+     "by": "Mitel MiCollab",
+     "score": "2026-12-18"
     },
     {
-     "name": "CVE-2026-41225",
-     "by": "F5 BIG-IP",
-     "score": "2026-12-16"
+     "name": "CVE-2026-146879",
+     "by": "Mitel MiCollab",
+     "score": "2026-12-18"
     },
     {
-     "name": "CVE-2026-145705",
-     "by": "Microsoft Windows",
-     "score": "2026-12-16"
+     "name": "CVE-2026-146868",
+     "by": "Mitel MiCollab and MiVoice",
+     "score": "2026-12-18"
     },
     {
-     "name": "CVE-2026-142383",
-     "by": "Fortinet FortiWeb",
-     "score": "2026-12-16"
+     "name": "CVE-2026-146859",
+     "by": "Mitel MiCollab",
+     "score": "2026-12-18"
     },
     {
-     "name": "CVE-2026-131524",
-     "by": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software a",
-     "score": "2026-12-16"
+     "name": "CVE-2026-146857",
+     "by": "Mitel MiCollab",
+     "score": "2026-12-18"
     }
    ]
   }

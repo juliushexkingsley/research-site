@@ -1,5 +1,103 @@
 [
  {
+  "date": "2026-12-19",
+  "meta": "cybersecurity",
+  "title": "Cybersecurity: what attackers exploit",
+  "data_as_of": "2026-12-19",
+  "changes": [
+   {
+    "kind": "leader",
+    "name": "Mitel",
+    "text": "new #1 (was Microsoft)"
+   },
+   {
+    "kind": "new",
+    "name": "Acronis",
+    "text": "enters B"
+   },
+   {
+    "kind": "down",
+    "name": "Apache",
+    "text": "S → A"
+   },
+   {
+    "kind": "down",
+    "name": "Apple",
+    "text": "S → B"
+   },
+   {
+    "kind": "down",
+    "name": "F5",
+    "text": "S → B"
+   },
+   {
+    "kind": "down",
+    "name": "Fortinet",
+    "text": "S → B"
+   },
+   {
+    "kind": "down",
+    "name": "Plex",
+    "text": "S → B"
+   },
+   {
+    "kind": "down",
+    "name": "Adobe",
+    "text": "A → B"
+   },
+   {
+    "kind": "down",
+    "name": "Barracuda Networks",
+    "text": "A → B"
+   },
+   {
+    "kind": "down",
+    "name": "Broadcom",
+    "text": "A → B"
+   },
+   {
+    "kind": "down",
+    "name": "Check Point",
+    "text": "A → B"
+   },
+   {
+    "kind": "down",
+    "name": "Citrix",
+    "text": "A → B"
+   },
+   {
+    "kind": "down",
+    "name": "Danfoss",
+    "text": "A → B"
+   },
+   {
+    "kind": "down",
+    "name": "Drupal",
+    "text": "A → B"
+   },
+   {
+    "kind": "down",
+    "name": "Google",
+    "text": "A → B"
+   },
+   {
+    "kind": "down",
+    "name": "Ivanti",
+    "text": "A → B"
+   },
+   {
+    "kind": "down",
+    "name": "Liferay",
+    "text": "A → B"
+   },
+   {
+    "kind": "out",
+    "name": "Ping Identity",
+    "text": "leaves the list (was A)"
+   }
+  ]
+ },
+ {
   "date": "2026-12-18",
   "meta": "cybersecurity",
   "title": "Cybersecurity: what attackers exploit",
