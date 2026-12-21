@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-12-21",
+  "meta": "cybersecurity",
+  "title": "Cybersecurity: what attackers exploit",
+  "data_as_of": "2026-12-21",
+  "changes": [
+   {
+    "kind": "out",
+    "name": "Zyxel",
+    "text": "leaves the list (was B)"
+   }
+  ]
+ },
+ {
   "date": "2026-12-19",
   "meta": "cybersecurity",
   "title": "Cybersecurity: what attackers exploit",

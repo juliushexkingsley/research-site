@@ -1,10 +1,10 @@
 {
  "title": "Cybersecurity: what attackers exploit",
- "as_of": "2026-12-20",
+ "as_of": "2026-12-21",
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
  "index_version": "2026.12.18",
- "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (145 entries), relative to the most-exploited vendor; 39 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
+ "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (144 entries), relative to the most-exploited vendor; 40 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
  "tiers": [
   {
    "tier": "S",
@@ -170,11 +170,6 @@
     {
      "name": "Zammad GmbH",
      "by": "Zammad",
-     "score": "2"
-    },
-    {
-     "name": "Zyxel",
-     "by": "Multiple Firewalls",
      "score": "2"
     }
    ]
