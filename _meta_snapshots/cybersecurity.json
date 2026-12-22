@@ -1,10 +1,10 @@
 {
  "title": "Cybersecurity: what attackers exploit",
- "as_of": "2026-12-21",
+ "as_of": "2026-12-22",
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
  "index_version": "2026.12.18",
- "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (144 entries), relative to the most-exploited vendor; 40 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
+ "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (140 entries), relative to the most-exploited vendor; 42 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
  "tiers": [
   {
    "tier": "S",
@@ -48,11 +48,6 @@
      "score": "4"
     },
     {
-     "name": "F5",
-     "by": "BIG-IP APM",
-     "score": "4"
-    },
-    {
      "name": "Fortinet",
      "by": "FortiWeb",
      "score": "4"
@@ -83,11 +78,6 @@
      "score": "3"
     },
     {
-     "name": "Check Point",
-     "by": "Multiple Products",
-     "score": "3"
-    },
-    {
      "name": "Citrix",
      "by": "NetScaler",
      "score": "3"
@@ -100,6 +90,11 @@
     {
      "name": "Drupal",
      "by": "Core",
+     "score": "3"
+    },
+    {
+     "name": "F5",
+     "by": "BIG-IP",
      "score": "3"
     },
     {
@@ -120,11 +115,6 @@
     {
      "name": "Ahsay",
      "by": "AhsayCBS",
-     "score": "2"
-    },
-    {
-     "name": "Arista",
-     "by": "VeloCloud Orchestrator",
      "score": "2"
     },
     {
@@ -221,12 +211,12 @@
      "score": "3"
     },
     {
-     "name": "Check Point Multiple Products",
+     "name": "Ivanti Connect Secure",
      "by": "",
      "score": "3"
     },
     {
-     "name": "Ivanti Connect Secure",
+     "name": "Citrix NetScaler",
      "by": "",
      "score": "3"
     }
