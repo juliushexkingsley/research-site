@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-12-23",
+  "meta": "cybersecurity",
+  "title": "Cybersecurity: what attackers exploit",
+  "data_as_of": "2026-12-23",
+  "changes": [
+   {
+    "kind": "up",
+    "name": "Apple",
+    "text": "B → A"
+   }
+  ]
+ },
+ {
   "date": "2026-12-22",
   "meta": "cybersecurity",
   "title": "Cybersecurity: what attackers exploit",
