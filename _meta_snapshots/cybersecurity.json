@@ -1,10 +1,10 @@
 {
  "title": "Cybersecurity: what attackers exploit",
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "index_version": "2026.12.22",
- "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (142 entries), relative to the most-exploited vendor; 43 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
+ "index_version": "2026.12.23",
+ "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (144 entries), relative to the most-exploited vendor; 42 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
  "tiers": [
   {
    "tier": "S",
@@ -63,11 +63,6 @@
      "score": "3"
     },
     {
-     "name": "Adobe",
-     "by": "Commerce and Magento",
-     "score": "3"
-    },
-    {
      "name": "Barracuda Networks",
      "by": "Email Security Gateway (ESG)",
      "score": "3"
@@ -113,6 +108,11 @@
      "score": "3"
     },
     {
+     "name": "Adobe",
+     "by": "Experience Manager",
+     "score": "2"
+    },
+    {
      "name": "Ahsay",
      "by": "AhsayCBS",
      "score": "2"
@@ -143,8 +143,18 @@
      "score": "2"
     },
     {
+     "name": "Quantum",
+     "by": "CatDV",
+     "score": "2"
+    },
+    {
      "name": "SAP",
      "by": "NetWeaver AS ABAP and ABAP Platform",
+     "score": "2"
+    },
+    {
+     "name": "Six Apart",
+     "by": "Movable Type",
      "score": "2"
     },
     {
@@ -243,6 +253,26 @@
    "measure": "latest KEV additions",
    "items": [
     {
+     "name": "CVE-2026-156442",
+     "by": "Quantum CatDV",
+     "score": "2026-12-23"
+    },
+    {
+     "name": "CVE-2026-156441",
+     "by": "Quantum CatDV",
+     "score": "2026-12-23"
+    },
+    {
+     "name": "CVE-2026-144980",
+     "by": "Six Apart Movable Type",
+     "score": "2026-12-23"
+    },
+    {
+     "name": "CVE-2026-125615",
+     "by": "Six Apart Movable Type",
+     "score": "2026-12-23"
+    },
+    {
      "name": "CVE-2026-145459",
      "by": "Apple iOS and iPadOS",
      "score": "2026-12-22"
@@ -270,26 +300,6 @@
     {
      "name": "CVE-2026-152079",
      "by": "Acronis Acronis Backup",
-     "score": "2026-12-18"
-    },
-    {
-     "name": "CVE-2026-152070",
-     "by": "Acronis Acronis Backup",
-     "score": "2026-12-18"
-    },
-    {
-     "name": "CVE-2026-146888",
-     "by": "Mitel MiCollab",
-     "score": "2026-12-18"
-    },
-    {
-     "name": "CVE-2026-146879",
-     "by": "Mitel MiCollab",
-     "score": "2026-12-18"
-    },
-    {
-     "name": "CVE-2026-146868",
-     "by": "Mitel MiCollab and MiVoice",
      "score": "2026-12-18"
     }
    ]
