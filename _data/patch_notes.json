@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-12-25",
+  "meta": "cybersecurity",
+  "title": "Cybersecurity: what attackers exploit",
+  "data_as_of": "2026-12-25",
+  "changes": [
+   {
+    "kind": "out",
+    "name": "WordPress",
+    "text": "leaves the list (was B)"
+   }
+  ]
+ },
+ {
   "date": "2026-12-24",
   "meta": "cybersecurity",
   "title": "Cybersecurity: what attackers exploit",
