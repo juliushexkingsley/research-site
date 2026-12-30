@@ -1,10 +1,10 @@
 {
  "title": "Cybersecurity: what attackers exploit",
- "as_of": "2026-12-29",
+ "as_of": "2026-12-30",
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "index_version": "2026.12.28",
- "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (141 entries), relative to the most-exploited vendor; 43 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
+ "index_version": "2026.12.29",
+ "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (144 entries), relative to the most-exploited vendor; 47 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
  "tiers": [
   {
    "tier": "S",
@@ -14,11 +14,6 @@
      "name": "Mitel",
      "by": "MiCollab",
      "score": "13"
-    },
-    {
-     "name": "Cisco",
-     "by": "Secure Email Gateway",
-     "score": "7"
     },
     {
      "name": "Microsoft",
@@ -31,6 +26,11 @@
    "tier": "A",
    "range": "5–6",
    "items": [
+    {
+     "name": "Cisco",
+     "by": "Secure Email Gateway",
+     "score": "6"
+    },
     {
      "name": "Apache",
      "by": "HTTP Server",
@@ -248,6 +248,26 @@
    "measure": "latest KEV additions",
    "items": [
     {
+     "name": "CVE-2026-52728",
+     "by": "pluginsGLPI GenericObject",
+     "score": "2026-12-29"
+    },
+    {
+     "name": "CVE-2026-161211",
+     "by": "Validator Nu.Validator",
+     "score": "2026-12-29"
+    },
+    {
+     "name": "CVE-2026-149358",
+     "by": "CAREL boss Supervisors",
+     "score": "2026-12-29"
+    },
+    {
+     "name": "CVE-2020-15175",
+     "by": "GLPI Project / Teclib GLPI",
+     "score": "2026-12-29"
+    },
+    {
      "name": "CVE-2026-155261",
      "by": "Rocket Software Rocket Terminal Emulator",
      "score": "2026-12-28"
@@ -276,26 +296,6 @@
      "name": "CVE-2026-144980",
      "by": "Six Apart Movable Type",
      "score": "2026-12-23"
-    },
-    {
-     "name": "CVE-2026-125615",
-     "by": "Six Apart Movable Type",
-     "score": "2026-12-23"
-    },
-    {
-     "name": "CVE-2026-145459",
-     "by": "Apple iOS and iPadOS",
-     "score": "2026-12-22"
-    },
-    {
-     "name": "CVE-2026-138442",
-     "by": "ServiceNow ServiceNow AI Platform",
-     "score": "2026-12-22"
-    },
-    {
-     "name": "CVE-2026-155117",
-     "by": "Mitel MiCollab",
-     "score": "2026-12-18"
     }
    ]
   }
