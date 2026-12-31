@@ -1,10 +1,10 @@
 {
  "title": "Cybersecurity: what attackers exploit",
- "as_of": "2026-12-30",
+ "as_of": "2026-12-31",
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "index_version": "2026.12.29",
- "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (144 entries), relative to the most-exploited vendor; 47 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
+ "index_version": "2026.12.30",
+ "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (151 entries), relative to the most-exploited vendor; 47 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
  "tiers": [
   {
    "tier": "S",
@@ -48,8 +48,13 @@
      "score": "4"
     },
     {
-     "name": "Fortinet",
-     "by": "FortiWeb",
+     "name": "Broadcom",
+     "by": "VMware vCenter",
+     "score": "4"
+    },
+    {
+     "name": "PaperCut",
+     "by": "PaperCut NG/MF",
      "score": "4"
     },
     {
@@ -68,11 +73,6 @@
      "score": "3"
     },
     {
-     "name": "Broadcom",
-     "by": "VMware vCenter Server",
-     "score": "3"
-    },
-    {
      "name": "Danfoss",
      "by": "AK-SM 800A Series",
      "score": "3"
@@ -85,6 +85,11 @@
     {
      "name": "F5",
      "by": "BIG-IP",
+     "score": "3"
+    },
+    {
+     "name": "Fortinet",
+     "by": "FortiWeb",
      "score": "3"
     },
     {
@@ -105,6 +110,11 @@
     {
      "name": "Six Apart",
      "by": "Movable Type",
+     "score": "3"
+    },
+    {
+     "name": "Trellix",
+     "by": "Trellix HX Console",
      "score": "3"
     },
     {
@@ -186,6 +196,11 @@
      "score": "4"
     },
     {
+     "name": "Trellix Trellix HX Console",
+     "by": "",
+     "score": "3"
+    },
+    {
      "name": "Six Apart Movable Type",
      "by": "",
      "score": "3"
@@ -219,11 +234,6 @@
      "name": "Danfoss AK-SM 800A Series",
      "by": "",
      "score": "3"
-    },
-    {
-     "name": "Ivanti Connect Secure",
-     "by": "",
-     "score": "3"
     }
    ]
   },
@@ -248,6 +258,46 @@
    "measure": "latest KEV additions",
    "items": [
     {
+     "name": "CVE-2026-94182",
+     "by": "PaperCut PaperCut NG/MF",
+     "score": "2026-12-30"
+    },
+    {
+     "name": "CVE-2026-160619",
+     "by": "PaperCut MF",
+     "score": "2026-12-30"
+    },
+    {
+     "name": "CVE-2026-160618",
+     "by": "PaperCut NG/MF",
+     "score": "2026-12-30"
+    },
+    {
+     "name": "CVE-2026-160616",
+     "by": "PaperCut PaperCut NG/MF",
+     "score": "2026-12-30"
+    },
+    {
+     "name": "CVE-2026-149566",
+     "by": "Broadcom VMware vCenter",
+     "score": "2026-12-30"
+    },
+    {
+     "name": "CVE-2026-13403",
+     "by": "Trellix Trellix HX Console",
+     "score": "2026-12-30"
+    },
+    {
+     "name": "CVE-2026-107105",
+     "by": "Trellix Trellix HX Console",
+     "score": "2026-12-30"
+    },
+    {
+     "name": "CVE-2026-107101",
+     "by": "Trellix Trellix HX Console",
+     "score": "2026-12-30"
+    },
+    {
      "name": "CVE-2026-52728",
      "by": "pluginsGLPI GenericObject",
      "score": "2026-12-29"
@@ -256,46 +306,6 @@
      "name": "CVE-2026-161211",
      "by": "Validator Nu.Validator",
      "score": "2026-12-29"
-    },
-    {
-     "name": "CVE-2026-149358",
-     "by": "CAREL boss Supervisors",
-     "score": "2026-12-29"
-    },
-    {
-     "name": "CVE-2020-15175",
-     "by": "GLPI Project / Teclib GLPI",
-     "score": "2026-12-29"
-    },
-    {
-     "name": "CVE-2026-155261",
-     "by": "Rocket Software Rocket Terminal Emulator",
-     "score": "2026-12-28"
-    },
-    {
-     "name": "CVE-2026-152654",
-     "by": "SonicWall SMA1000 Appliances",
-     "score": "2026-12-28"
-    },
-    {
-     "name": "CVE-2026-139968",
-     "by": "Six Apart Movable Type",
-     "score": "2026-12-28"
-    },
-    {
-     "name": "CVE-2026-156442",
-     "by": "Quantum CatDV",
-     "score": "2026-12-23"
-    },
-    {
-     "name": "CVE-2026-156441",
-     "by": "Quantum CatDV",
-     "score": "2026-12-23"
-    },
-    {
-     "name": "CVE-2026-144980",
-     "by": "Six Apart Movable Type",
-     "score": "2026-12-23"
     }
    ]
   }

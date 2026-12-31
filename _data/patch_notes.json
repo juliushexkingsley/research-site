@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-31",
+  "meta": "cybersecurity",
+  "title": "Cybersecurity: what attackers exploit",
+  "data_as_of": "2026-12-31",
+  "changes": [
+   {
+    "kind": "new",
+    "name": "PaperCut",
+    "text": "enters B"
+   },
+   {
+    "kind": "new",
+    "name": "Trellix",
+    "text": "enters B"
+   }
+  ]
+ },
+ {
   "date": "2026-12-30",
   "meta": "cybersecurity",
   "title": "Cybersecurity: what attackers exploit",
