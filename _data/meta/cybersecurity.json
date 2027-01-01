@@ -1,10 +1,10 @@
 {
  "title": "Cybersecurity: what attackers exploit",
- "as_of": "2026-12-31",
+ "as_of": "2027-01-01",
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "index_version": "2026.12.30",
- "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (151 entries), relative to the most-exploited vendor; 47 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
+ "index_version": "2026.12.31",
+ "method": "Vendors tiered by vulnerabilities CISA confirmed exploited in the last 90 days (150 entries), relative to the most-exploited vendor; 48 vendors with one entry each are not listed. The product under each vendor is its most-hit one.",
  "tiers": [
   {
    "tier": "S",
@@ -171,11 +171,6 @@
      "name": "Veeam",
      "by": "Service Provider Console",
      "score": "2"
-    },
-    {
-     "name": "Zammad GmbH",
-     "by": "Zammad",
-     "score": "2"
     }
    ]
   }
@@ -258,6 +253,11 @@
    "measure": "latest KEV additions",
    "items": [
     {
+     "name": "CVE-2026-160777",
+     "by": "Halo Service Solutions HaloPSA",
+     "score": "2026-12-31"
+    },
+    {
      "name": "CVE-2026-94182",
      "by": "PaperCut PaperCut NG/MF",
      "score": "2026-12-30"
@@ -300,11 +300,6 @@
     {
      "name": "CVE-2026-52728",
      "by": "pluginsGLPI GenericObject",
-     "score": "2026-12-29"
-    },
-    {
-     "name": "CVE-2026-161211",
-     "by": "Validator Nu.Validator",
      "score": "2026-12-29"
     }
    ]

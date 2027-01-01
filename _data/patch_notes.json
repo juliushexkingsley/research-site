@@ -1,5 +1,18 @@
 [
  {
+  "date": "2027-01-01",
+  "meta": "cybersecurity",
+  "title": "Cybersecurity: what attackers exploit",
+  "data_as_of": "2027-01-01",
+  "changes": [
+   {
+    "kind": "out",
+    "name": "Zammad GmbH",
+    "text": "leaves the list (was B)"
+   }
+  ]
+ },
+ {
   "date": "2026-12-31",
   "meta": "cybersecurity",
   "title": "Cybersecurity: what attackers exploit",
